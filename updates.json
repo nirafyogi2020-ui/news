@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:46:39.000Z",
+  "updated": "2026-11-29T02:03:31.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-11-29-auto-2026-11-29-light-rain-snowfall-possible-in-selected-himalayan-reg/",
+      "title": "Light rain, snowfall possible in selected Himalayan regions",
+      "time": "2026-11-29T02:03:31.000Z",
+      "summary": "KATHMANDU: No significant weather system is currently affecting the country.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-11-29-auto-2026-11-29-25469259/",
       "title": "नारायणगढ–मुग्लिन सडक आजदेखि दैनिक ५ घण्टा बन्द",
