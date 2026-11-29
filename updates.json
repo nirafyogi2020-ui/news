@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T04:40:50.000Z",
+  "updated": "2026-11-29T00:03:57.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-11-29-auto-2026-11-29-f1ddab71/",
+      "title": "मन्त्री श्रेष्ठबाट म्याग्दी र पर्वतका बाढी प्रभावित क्षेत्रको निरीक्षण",
+      "time": "2026-11-29T00:03:57.000Z",
+      "summary": "म्याग्दी– ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले कालीगण्डकी नदीमा आएको बाढीबाट क्षति पुगेका म्याग्दी र पर्वतका विभिन्न क्षेत्रको शनिबार स्थलगत निरीक्षण गरेका छन् ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
     {
       "url": "/updates/2026-11-28-auto-2026-11-28-mahayagya-in-memory-of-departed-soul-of-ancestors/",
       "title": "Mahayagya in memory of departed soul of ancestors",
