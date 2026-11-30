@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T04:51:36.000Z",
+  "updated": "2026-11-30T06:02:40.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -113,21 +113,21 @@
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
     {
+      "url": "/updates/2026-11-30-auto-2026-11-30-full-text-of-decisions-from-38th-disaster-management-c/",
+      "title": "Full text of decisions from 38th disaster management committee meeting",
+      "time": "2026-11-30T06:02:40.000Z",
+      "summary": "KATHMANDU: The National Disaster Risk Reduction and Management Executive Committee has announced a wide-ranging set of decisions on housing reconstruction, financial assistance, business recovery, relocation of vulnerable settlements and…",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
+    {
       "url": "/updates/2026-11-30-auto-2026-11-30-kmc-pledges-greater-youth-role-in-climate-action/",
       "title": "KMC pledges greater youth role in climate action",
       "time": "2026-11-30T04:51:36.000Z",
       "summary": "KATHMANDU: The Kathmandu Metropolitan City (KMC) has pledged to prioritize the participation of children and young people in climate action and incorporate practical climate and disaster-risk education into the local school curriculum.",
       "sources": [
         "Nepalnews"
-      ]
-    },
-    {
-      "url": "/updates/2026-11-30-auto-2026-11-30-metropolis-commits-to-include-climate-change-topics-in/",
-      "title": "Metropolis commits to include climate change topics in school curriculum",
-      "time": "2026-11-30T03:53:04.000Z",
-      "summary": "Kathmandu, November 30 Kathmandu Metropolitan City has committed to prioritising the participation of children and youth in action against climate change.",
-      "sources": [
-        "Onlinekhabar"
       ]
     },
     {

@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-30T04:51:36.000Z",
+  "updated": "2026-11-30T06:02:40.000Z",
   "posts": [
+    {
+      "id": "auto-2026-11-30-full-text-of-decisions-from-38th-disaster-management-committ",
+      "title": "Full text of decisions from 38th disaster management committee meeting",
+      "time": "2026-11-30T06:02:40.000Z",
+      "image": "",
+      "body": [
+        "KATHMANDU: The National Disaster Risk Reduction and Management Executive Committee has announced a wide-ranging set of decisions on housing reconstruction, financial assistance, business recovery, relocation of vulnerable settlements and…"
+      ],
+      "sources": [
+        {
+          "name": "Nepalnews",
+          "url": "https://english.nepalnews.com/s/nation/full-text-of-decisions-from-38th-disaster-management-committee-meeting/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-11-30-kmc-pledges-greater-youth-role-in-climate-action",
       "title": "KMC pledges greater youth role in climate action",
@@ -13,22 +29,6 @@
         {
           "name": "Nepalnews",
           "url": "https://english.nepalnews.com/s/nation/kmc-pledges-greater-youth-role-in-climate-action/"
-        }
-      ],
-      "auto": true
-    },
-    {
-      "id": "auto-2026-11-30-metropolis-commits-to-include-climate-change-topics-in-schoo",
-      "title": "Metropolis commits to include climate change topics in school curriculum",
-      "time": "2026-11-30T03:53:04.000Z",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/11/Kathmandu-Climate-Summit-1024x682-1.jpeg",
-      "body": [
-        "Kathmandu, November 30 Kathmandu Metropolitan City has committed to prioritising the participation of children and youth in action against climate change."
-      ],
-      "sources": [
-        {
-          "name": "Onlinekhabar",
-          "url": "https://english.onlinekhabar.com/climate-change-in-school-curriculum.html"
         }
       ],
       "auto": true
