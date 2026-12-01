@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:16:05.000Z",
+  "updated": "2026-12-01T02:41:13.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-01-auto-2026-12-01-0e7364e4/",
+      "title": "सरुवाका लागि प्रधानमन्त्रीलाई बाढी प्रभावित इन्जिनियरको अपिल",
+      "time": "2026-12-01T02:41:13.000Z",
+      "summary": "यस्तो असाधारण दुःखद परिस्थितिमा एकअर्काबाट टाढा रहनु हाम्रो लागि मुस्किल छ। हामी दुवैलाई एकअर्काको साथमा भए मनका कुरा भन्न र सुन्न, पीडामा सहारा दिन र जिन्दगी सम्हाल्ने प्रयास गर्न अलि सजिलो हुन्थ्यो कि!",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2026-12-01-auto-2026-12-01-landslide-affected-residents-of-chumnubri-to-be-reloca/",
       "title": "Landslide-affected residents of Chumnubri to be relocated",

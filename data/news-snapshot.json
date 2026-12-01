@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:46:36.767Z",
+  "updated": "2026-12-01T02:47:54.252Z",
   "items": [
     {
       "title": "‘Sarathi’ is a sincere, slow-burning drama that deserves a bigger audience",
@@ -8,7 +8,25 @@
       "time": "2026-12-01T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/movie-1796089485.jpg"
+      "image": null
+    },
+    {
+      "title": "सरुवाका लागि प्रधानमन्त्रीलाई बाढी प्रभावित इन्जिनियरको अपिल",
+      "url": "https://www.onlinekhabar.com/2026/12/2068332/flood-affected-engineer-appeals-to-prime-minister-for-transfer",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-01T02:41:13.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "11-MW Dudhpokhari Chepe Hydro connected to national grid",
+      "url": "https://risingnepaldaily.com/news/89223",
+      "source": "The Rising Nepal",
+      "time": "2026-12-01T01:55:11.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
     },
     {
       "title": "Landslide-affected residents of Chumnubri to be relocated",
@@ -17,25 +35,7 @@
       "time": "2026-12-01T01:16:05.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/pahero.jpg"
-    },
-    {
-      "title": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
-      "url": "https://www.setopati.com/kinmel/economy/403744",
-      "source": "Setopati",
-      "time": "2026-12-01T01:09:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.setopati.com/uploads/posts/Rasuwa-Bhotekoshi-Trishuli-Flood_NPL-(3)-1787736824.jpeg"
-    },
-    {
-      "title": "चुमनुब्रीका पहिरो पीडितलाई स्थानान्तरण गरिने",
-      "url": "https://khabarhub.com/2026/01/1053336/",
-      "source": "Khabarhub",
-      "time": "2026-12-01T00:08:42.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.khabarhub.com/wp-content/uploads/2026/12/Garkha-budhi-gandaki-badhi-2-400x220.jpg"
+      "image": null
     },
     {
       "title": "रसुवा बाढी प्रभावितको निश्चित कर्जा मिनाहा गर्ने घोषणा",
@@ -44,7 +44,7 @@
       "time": "2026-11-30T15:57:04.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/08/Trishuli-badhi5-1024x632.jpg"
+      "image": null
     },
     {
       "title": "Chief Minister Thapa Magar conducts onsite inspection of flood-hit areas in Nuwakot",
@@ -53,16 +53,7 @@
       "time": "2026-11-30T13:09:39.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/11/kiran.jpg"
-    },
-    {
-      "title": "Bhote Koshi flood-affected people still staying in riverbank and temporary shelters",
-      "url": "https://english.nepalnews.com/s/society/bhote-koshi-flood-affected-people-still-staying-in-riverbank-and-temporary-shelters/",
-      "source": "Nepalnews",
-      "time": "2026-11-30T12:10:29.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/11/BHOTE-KOSHI.jpg"
+      "image": null
     },
     {
       "title": "बाढीले पुल बगाएपछि किसानलाई सास्ती",
@@ -71,25 +62,7 @@
       "time": "2026-11-30T11:17:07.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/pul-2-1-1024x500.jpg"
-    },
-    {
-      "title": "पान मसाला विज्ञापन प्रकरणमा अजय देवगनलाई झट्का",
-      "url": "https://www.onlinekhabar.com/2026/11/2068066/ajay-devgn-gets-a-shock-in-the-pan-masala-advertisement-case",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-11-30T11:01:49.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/11/ajaya-devgan.jpg"
-    },
-    {
-      "title": "रसुवा बाढी स्मृतिमा ‘हिमालय विपद् स्मारक तथा अनुसन्धान केन्द्र’ स्थापना गरिने",
-      "url": "https://www.onlinekhabar.com/2026/11/2068064/himalayan-disaster-memorial-and-research-center-to-be-established-in-memory-of-rasuwa-flood",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-11-30T10:54:28.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/08/Betrawati-ghantaghar-4-1024x681.jpg"
+      "image": null
     },
     {
       "title": "Cabinet makes four decisions on education, dairy development and railway management",
@@ -98,7 +71,7 @@
       "time": "2026-11-30T09:58:40.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/11/Cabinet-1-1024x500-1.jpg"
+      "image": null
     },
     {
       "title": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
@@ -107,7 +80,7 @@
       "time": "2026-11-30T09:15:36.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/09/Trishuli-betrawati-devighat-16.jpg"
+      "image": null
     },
     {
       "title": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
@@ -116,7 +89,7 @@
       "time": "2026-11-30T09:11:22.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/09/Rasuwa-flood-syaphrubesi-bhotekoshi-16.jpg"
+      "image": null
     },
     {
       "title": "Government offers interest subsidies to Bhotekoshi flood-hit borrowers",
@@ -125,7 +98,7 @@
       "time": "2026-11-30T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/thumb2-1796054763.jpg"
+      "image": null
     },
     {
       "title": "Government unveils 25-point reform package to revive sluggish economy",
@@ -134,7 +107,7 @@
       "time": "2026-11-30T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/financeministeryoffice03312026dsc594707720260903081000x0-1796052720.jpg"
+      "image": null
     },
     {
       "title": "Army lacks equipment to install Bailey bridge over Trishuli",
@@ -143,7 +116,7 @@
       "time": "2026-11-30T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/dhungetrishulibelibridge301120261127361000x0-1796051589.jpg"
+      "image": null
     },
     {
       "title": "Britain’s ambassador on festivals, floods and foreign investment",
