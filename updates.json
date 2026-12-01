@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T06:02:40.000Z",
+  "updated": "2026-12-01T00:08:42.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-01-auto-2026-12-01-ae266100/",
+      "title": "चुमनुब्रीका पहिरो पीडितलाई स्थानान्तरण गरिने",
+      "time": "2026-12-01T00:08:42.000Z",
+      "summary": "गोरखा– विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन कार्यकारी समितिले पहिरोका कारण उच्च जोखिममा रहेका चुमनुब्री गाउँपालिका–३ देवल गाउँका पीडितलाई सुरक्षित ठाउँमा सार्न स्वीकृति दिएको छ ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
     {
       "url": "/updates/2026-11-30-auto-2026-11-30-full-text-of-decisions-from-38th-disaster-management-c/",
       "title": "Full text of decisions from 38th disaster management committee meeting",
