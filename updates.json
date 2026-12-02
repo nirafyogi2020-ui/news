@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:40:36.000Z",
+  "updated": "2026-12-02T09:38:12.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-02-auto-2026-12-02-90f2faf7/",
+      "title": "कश्मीरको शेषनाग हिमतालमा डोजर चलाएपछि विरोध, वातावरण विनाश हुने चिन्ता",
+      "time": "2026-12-02T09:38:12.000Z",
+      "summary": "हिमाली क्षेत्रमा भारतले सडक तथा रेलमार्गसहितका पूर्वाधार आयोजना तीव्र गतिमा अघि बढाइरहेका बेला हिमताल क्षेत्रमा भइरहेको उत्खननले पर्यावरणीय विनाश निम्त्याउने भन्दै स्थानीयले विरोध गरेका छन् ।",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2026-12-02-auto-2026-12-02-mustang-officials-receive-training-on-disaster-recover/",
       "title": "Mustang officials receive training on disaster recovery grants and information systems",
