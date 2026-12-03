@@ -1,18 +1,50 @@
 {
-  "updated": "2026-12-02T23:40:51.000Z",
+  "updated": "2026-12-03T01:53:38.000Z",
   "posts": [
     {
-      "id": "auto-2026-12-03-291496f2",
-      "title": "सेनाको मध्यपृतनाअन्तर्गत आज भूतपूर्व सैनिक सम्मेलन हुँदै",
-      "time": "2026-12-02T23:40:51.000Z",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Ex-Army-photo-RSS-1024x683.jpeg",
+      "id": "auto-2026-12-03-parliamentary-committee-meeting-today-to-discuss-private-sec",
+      "title": "Parliamentary committee meeting today to discuss private sector impact of Bhotekoshi disaster",
+      "time": "2026-12-03T01:53:38.000Z",
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/09/Trishuli-betrawati-devighat-16.jpg",
       "body": [
-        "१७ मंसिर, चितवन । सैनिक कल्याणकारी बोर्डको समन्वयमा मध्यपृतना हेडक्वार्टरअन्तर्गत आज पाँच जिल्लाका भूतपूर्व सैनिकको सम्मेलन हुँदैछ ।"
+        "Homes destroyed by the Bhotekoshi flood in Trishuli. Kathmandu, December 3 A parliamentary special committee formed to examine the impact of climate change in the Himalayas, climate justice and the Bhotekoshi-Trishuli disaster is scheduled…"
+      ],
+      "sources": [
+        {
+          "name": "Onlinekhabar",
+          "url": "https://english.onlinekhabar.com/private-sector-impact-bhotekoshi.html"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "auto-2026-12-03-8cd4b0fa",
+      "title": "भोटेकोशी-त्रिशूली विपद्सम्बन्धी संसदीय विशेष समितिको बैठक बस्दै, निजी क्षेत्रमा पारेको प्रभावबारे छलफल हुने",
+      "time": "2026-12-03T01:06:02.000Z",
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/08/Rasuwa-9-1024x576.jpeg",
+      "body": [
+        "१७ मंसिर, काठमाडौं । हिमालमा जलवायु परिवर्तनको प्रभाव, जलवायु न्याय तथा भोटेकोशी-त्रिशुली विपद्सम्बन्धी संसदीय विशेष समितिको बैठक आज बस्दै छ ।"
       ],
       "sources": [
         {
           "name": "Onlinekhabar (Nepali)",
-          "url": "https://www.onlinekhabar.com/2026/12/2069642/ex-servicemens-conference-to-be-held-today-under-the-auspices-of-the-army"
+          "url": "https://www.onlinekhabar.com/2026/12/2069681/parliamentary-special-committee-on-bhotekoshi-trishuli-disaster-to-meet-to-discuss-impact-on-private-sector"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "auto-2026-12-03-0b4ad518",
+      "title": "नेपाली सेनाको मध्यपृतनाअन्तर्गत आज भूतपूर्व सैनिक सम्मेलन हुँदै",
+      "time": "2026-12-03T01:01:32.000Z",
+      "image": "https://www.khabarhub.com/wp-content/uploads/2026/12/bhupu-sena-400x220.jpg",
+      "body": [
+        "चितवन– सैनिक कल्याणकारी बोर्डको समन्वयमा मध्यपृतना हेडक्वार्टरअन्तर्गत आज पाँच जिल्लाका भूतपूर्व सैनिकको सम्मेलन हुँदैछ ।"
+      ],
+      "sources": [
+        {
+          "name": "Khabarhub",
+          "url": "https://khabarhub.com/2026/03/1054024/"
         }
       ],
       "auto": true

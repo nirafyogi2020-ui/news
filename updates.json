@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:40:51.000Z",
+  "updated": "2026-12-03T01:53:38.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -113,12 +113,30 @@
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
     {
-      "url": "/updates/2026-12-03-auto-2026-12-03-291496f2/",
-      "title": "सेनाको मध्यपृतनाअन्तर्गत आज भूतपूर्व सैनिक सम्मेलन हुँदै",
-      "time": "2026-12-02T23:40:51.000Z",
-      "summary": "१७ मंसिर, चितवन । सैनिक कल्याणकारी बोर्डको समन्वयमा मध्यपृतना हेडक्वार्टरअन्तर्गत आज पाँच जिल्लाका भूतपूर्व सैनिकको सम्मेलन हुँदैछ ।",
+      "url": "/updates/2026-12-03-auto-2026-12-03-parliamentary-committee-meeting-today-to-discuss-priva/",
+      "title": "Parliamentary committee meeting today to discuss private sector impact of Bhotekoshi disaster",
+      "time": "2026-12-03T01:53:38.000Z",
+      "summary": "Homes destroyed by the Bhotekoshi flood in Trishuli. Kathmandu, December 3 A parliamentary special committee formed to examine the impact of climate change in the Himalayas, climate justice and the Bhotekoshi-Trishuli disaster is scheduled…",
+      "sources": [
+        "Onlinekhabar"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-03-auto-2026-12-03-8cd4b0fa/",
+      "title": "भोटेकोशी-त्रिशूली विपद्सम्बन्धी संसदीय विशेष समितिको बैठक बस्दै, निजी क्षेत्रमा पारेको प्रभावबारे छलफल हुने",
+      "time": "2026-12-03T01:06:02.000Z",
+      "summary": "१७ मंसिर, काठमाडौं । हिमालमा जलवायु परिवर्तनको प्रभाव, जलवायु न्याय तथा भोटेकोशी-त्रिशुली विपद्सम्बन्धी संसदीय विशेष समितिको बैठक आज बस्दै छ ।",
       "sources": [
         "Onlinekhabar (Nepali)"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-03-auto-2026-12-03-0b4ad518/",
+      "title": "नेपाली सेनाको मध्यपृतनाअन्तर्गत आज भूतपूर्व सैनिक सम्मेलन हुँदै",
+      "time": "2026-12-03T01:01:32.000Z",
+      "summary": "चितवन– सैनिक कल्याणकारी बोर्डको समन्वयमा मध्यपृतना हेडक्वार्टरअन्तर्गत आज पाँच जिल्लाका भूतपूर्व सैनिकको सम्मेलन हुँदैछ ।",
+      "sources": [
+        "Khabarhub"
       ]
     },
     {
