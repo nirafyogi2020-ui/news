@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:10:43.000Z",
+  "updated": "2026-12-04T04:23:24.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-04-auto-2026-12-04-light-rain-and-snowfall-likely-in-high-himalayan-regio/",
+      "title": "Light rain and snowfall likely in high Himalayan regions, fog expected in Tarai and valleys",
+      "time": "2026-12-04T04:23:24.000Z",
+      "summary": "Kathmandu, December 4 Nepal is currently experiencing a partial influence of westerly winds.",
+      "sources": [
+        "Onlinekhabar"
+      ]
+    },
     {
       "url": "/updates/2026-12-04-auto-2026-12-04-floods-landslides-cost-loss-of-rs-80-million/",
       "title": "Floods, landslides cost loss of Rs 80 million",
