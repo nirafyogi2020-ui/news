@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:43:15.000Z",
+  "updated": "2026-12-04T04:10:43.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-04-auto-2026-12-04-floods-landslides-cost-loss-of-rs-80-million/",
+      "title": "Floods, landslides cost loss of Rs 80 million",
+      "time": "2026-12-04T04:10:43.000Z",
+      "summary": "PARBAT: Floods and landslides caused an estimated loss and damage over Rs 80 million, especially to the agriculture, livestock and irrigation areas, in Parbat.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-04-auto-2026-12-04-23705b75/",
       "title": "९९ दिनपछि भैँसे–तुप्चे सडक सम्पर्क पुनःस्थापित",
