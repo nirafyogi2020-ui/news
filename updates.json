@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:23:24.000Z",
+  "updated": "2026-12-05T02:31:30.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-05-auto-2026-12-05-d124881c/",
+      "title": "रित्तिँदो लिमी : विपद्सँग जुध्दै महिलाले जोगाइरहेछन् थातथलो",
+      "time": "2026-12-05T02:31:30.000Z",
+      "summary": "सुविधा खोज्दै गाउँलेहरूले थातथलो छोड्दै गएपछि सिंगो गाउँ सुनसान बन्न पुगेको छ। तर यहाँका केही महिला आफ्नो थातथलो, आस्था र पहिचान जोगाउन गाउँमै संघर्ष गरिरहेका छन् ।",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2026-12-04-auto-2026-12-04-light-rain-and-snowfall-likely-in-high-himalayan-regio/",
       "title": "Light rain and snowfall likely in high Himalayan regions, fog expected in Tarai and valleys",
