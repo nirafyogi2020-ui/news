@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-06T01:44:05.000Z",
+  "updated": "2026-12-06T02:26:11.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-06-ea0e412f",
+      "title": "बेत्रावतीको बाढीले क्षतिग्रस्त घरमा मानव कंकाल भेटियो",
+      "time": "2026-12-06T02:26:11.000Z",
+      "image": "",
+      "body": [
+        "२० मंसिर, काठमाडौं । रसुवाको उत्तरगया गाउँपालिका-५ बेत्रावतीमा मानव कंकाल फेला परेको छ । गत भदौ १० गते आएको बाढीले क्षति पुर्‍याएको हिमालयन बैंक रहेको घरको चौथो तलामा कंकाल भेटिएको हो ।"
+      ],
+      "sources": [
+        {
+          "name": "Onlinekhabar (Nepali)",
+          "url": "https://www.onlinekhabar.com/2026/12/2071324/human-skeleton-found-in-flood-damaged-house-in-betrawati"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-06-himalayan-regions-to-remain-generally-cloudy",
       "title": "Himalayan regions to remain generally cloudy",
@@ -21,7 +37,7 @@
       "id": "auto-2026-12-05-535cd531",
       "title": "हिमालय टेलिभिजनकर्मी अर्याल सम्मानित",
       "time": "2026-12-05T14:49:13.000Z",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Ramchandra-aryal.jpg",
+      "image": "",
       "body": [
         "१९ मंसिर, काठमाडौं । हिमालय टेलिभिजनका रिपोर्टिङ संयोजक रामचन्द्र अर्याल सम्मानित भएका छन् ।"
       ],

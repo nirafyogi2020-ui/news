@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:44:05.000Z",
+  "updated": "2026-12-06T02:26:11.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-06-auto-2026-12-06-ea0e412f/",
+      "title": "बेत्रावतीको बाढीले क्षतिग्रस्त घरमा मानव कंकाल भेटियो",
+      "time": "2026-12-06T02:26:11.000Z",
+      "summary": "२० मंसिर, काठमाडौं । रसुवाको उत्तरगया गाउँपालिका-५ बेत्रावतीमा मानव कंकाल फेला परेको छ । गत भदौ १० गते आएको बाढीले क्षति पुर्‍याएको हिमालयन बैंक रहेको घरको चौथो तलामा कंकाल भेटिएको हो ।",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2026-12-06-auto-2026-12-06-himalayan-regions-to-remain-generally-cloudy/",
       "title": "Himalayan regions to remain generally cloudy",
