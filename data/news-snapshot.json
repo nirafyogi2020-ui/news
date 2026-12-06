@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:30:52.640Z",
+  "updated": "2026-12-06T04:38:58.575Z",
   "items": [
     {
       "title": "Australian, South African nationals among eight killed in Pakistan’s Barrick’s gold mine attack",
@@ -9,6 +9,15 @@
       "kind": "press",
       "region": "nepal",
       "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/2026-12-05T111335Z_2_LYNXMPEMB407C_RTROPTP_4_PAKISTAN-SECURITY-MINE.JPG"
+    },
+    {
+      "title": "Police investigate missing iPhone and damaged luggage at Pokhara airport",
+      "url": "https://english.onlinekhabar.com/missing-iphone-pokhara-airport.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-06T04:33:48.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2022/08/Pokhara-International-Airport-Main-Building-1024x583-1.jpg"
     },
     {
       "title": "बेत्रावतीको बाढीले क्षतिग्रस्त घरमा मानव कंकाल भेटियो",
@@ -89,7 +98,7 @@
       "time": "2026-12-05T04:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/09/KTm-SAB-management-5-1024x632-1.jpg"
+      "image": null
     },
     {
       "title": "Thousands missing since Nepal flood disaster declared dead",
