@@ -1,11 +1,27 @@
 {
-  "updated": "2026-12-05T14:49:13.000Z",
+  "updated": "2026-12-06T01:44:05.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-06-himalayan-regions-to-remain-generally-cloudy",
+      "title": "Himalayan regions to remain generally cloudy",
+      "time": "2026-12-06T01:44:05.000Z",
+      "image": "",
+      "body": [
+        "KATHMANDU: A western low-pressure system is currently having a partial influence on the country. The Meteorological Forecasting Division said the Himalayan regions are generally cloudy, while the hills will see partly cloudy skies today."
+      ],
+      "sources": [
+        {
+          "name": "Nepalnews",
+          "url": "https://english.nepalnews.com/s/weather/himalayan-regions-to-remain-generally-cloudy/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-05-535cd531",
       "title": "हिमालय टेलिभिजनकर्मी अर्याल सम्मानित",
       "time": "2026-12-05T14:49:13.000Z",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Ramchandra-aryal.jpg",
+      "image": "",
       "body": [
         "१९ मंसिर, काठमाडौं । हिमालय टेलिभिजनका रिपोर्टिङ संयोजक रामचन्द्र अर्याल सम्मानित भएका छन् ।"
       ],

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:49:13.000Z",
+  "updated": "2026-12-06T01:44:05.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-06-auto-2026-12-06-himalayan-regions-to-remain-generally-cloudy/",
+      "title": "Himalayan regions to remain generally cloudy",
+      "time": "2026-12-06T01:44:05.000Z",
+      "summary": "KATHMANDU: A western low-pressure system is currently having a partial influence on the country. The Meteorological Forecasting Division said the Himalayan regions are generally cloudy, while the hills will see partly cloudy skies today.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-05-auto-2026-12-05-535cd531/",
       "title": "हिमालय टेलिभिजनकर्मी अर्याल सम्मानित",
