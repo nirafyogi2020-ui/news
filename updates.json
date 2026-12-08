@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:13:30.000Z",
+  "updated": "2026-12-08T09:58:39.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-08-auto-2026-12-08-govt-extends-disaster-hit-status-of-16-local-units-in-/",
+      "title": "Govt extends disaster-hit status of 16 local units in 5 districts by 3 months",
+      "time": "2026-12-08T09:58:39.000Z",
+      "summary": "Kathmandu, December 8 The government has extended the designation of local units in five districts affected by the Rasuwa Bhotekoshi floods as disaster-hit areas for another three months.",
+      "sources": [
+        "Onlinekhabar"
+      ]
+    },
     {
       "url": "/updates/2026-12-08-auto-2026-12-08-1bb8a7b4/",
       "title": "भोटेकोशी बाढी प्रभावित क्षेत्र थप तीन महिना विपद् सङ्कटग्रस्त घोषणा",
