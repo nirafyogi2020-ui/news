@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T09:58:39.000Z",
+  "updated": "2026-12-09T01:49:59.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-09-auto-2026-12-09-light-rain-snowfall-likely-in-himalayan-hilly-regions/",
+      "title": "Light rain, snowfall likely in Himalayan, hilly regions",
+      "time": "2026-12-09T01:49:59.000Z",
+      "summary": "KATHMANDU: Currently, there is a partial influence of westerly low pressure system in the country.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-08-auto-2026-12-08-govt-extends-disaster-hit-status-of-16-local-units-in-/",
       "title": "Govt extends disaster-hit status of 16 local units in 5 districts by 3 months",
