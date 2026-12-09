@@ -1,59 +1,32 @@
 {
-  "updated": "2026-12-09T01:53:04.555Z",
+  "updated": "2026-12-09T09:53:01.694Z",
   "items": [
     {
-      "title": "Light rain, snowfall likely in Himalayan, hilly regions",
-      "url": "https://english.nepalnews.com/s/weather/light-rain-snowfall-likely-in-himalayan-hilly-regions/",
-      "source": "Nepalnews",
-      "time": "2026-12-09T01:49:59.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2025/10/Rain-fall-pani-pareko.jpg"
-    },
-    {
-      "title": "Nepal: Housing Recovery Pathways - Rasuwa-Bhotekoshi Floods Response",
-      "url": "https://reliefweb.int/report/nepal/housing-recovery-pathways-rasuwa-bhotekoshi-floods-response",
-      "source": "ReliefWeb (UN OCHA)",
-      "time": "2026-12-08T16:51:16.000Z",
-      "kind": "official",
-      "region": "global",
-      "image": null
-    },
-    {
-      "title": "Government declares 3,915 missing in Bhote Koshi floods legally dead",
-      "url": "https://english.nepalnews.com/s/nation/government-declares-3915-missing-in-bhote-koshi-floods-legally-dead/",
-      "source": "Nepalnews",
-      "time": "2026-12-08T14:43:04.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/10/rasuwa-badi-1-768x382-1.jpg"
-    },
-    {
-      "title": "Nepal, India discuss flood management, hydropower projects and electricity trade",
-      "url": "https://english.nepalnews.com/s/diplomacy/nepal-india-discuss-flood-management-hydropower-projects-and-electricity-trade/",
-      "source": "Nepalnews",
-      "time": "2026-12-08T14:34:38.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-08-at-7.39.21-PM.jpeg"
-    },
-    {
-      "title": "नेपालका बाढी प्रभावितलाई यूएईको ५० लाख डलर सहयोग",
-      "url": "https://www.onlinekhabar.com/2026/12/2073081/uae-provides-5-million-in-aid-to-flood-victims-in-nepal",
+      "title": "बाढीले घर गुमेपछि विद्यालयमै आश्रय",
+      "url": "https://www.onlinekhabar.com/2026/12/2073702/shelter-at-school-after-losing-home-in-flood",
       "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-08T12:19:53.000Z",
+      "time": "2026-12-09T09:44:44.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/e51a3985-bdce-4160-8951-e17831ae911c-e1796732371203-1024x720.jpeg"
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/shiladevi-school-nuwakot-1024x538.jpg"
     },
     {
-      "title": "Govt extends disaster-hit status of 16 local units in 5 districts by 3 months",
-      "url": "https://english.onlinekhabar.com/govt-extends-disaster-hit-status-of-16-local-units-in-5-districts-by-3-months.html",
-      "source": "Onlinekhabar",
-      "time": "2026-12-08T09:58:39.000Z",
+      "title": "Nepal Infrastructure Summit: Metro rail to hydropower projects await investment",
+      "url": "https://english.nepalnews.com/s/business/nepal-infrastructure-summit-metro-rail-to-hydropower-projects-await-investment/",
+      "source": "Nepalnews",
+      "time": "2026-12-09T04:40:25.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Rasuwa-flood-3-1-1024x683-1.jpg"
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/Purwadhar_sammelan.jpg"
+    },
+    {
+      "title": "Hydropower plant dispute halts bridge building",
+      "url": "https://risingnepaldaily.com/news/89553",
+      "source": "The Rising Nepal",
+      "time": "2026-12-09T04:22:06.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://risingnepaldaily.com/storage/media/113349/Untitled-1.jpg"
     },
     {
       "title": "Himalaya Airlines to launch direct Kathmandu–Sharjah flights from December 23",
@@ -63,15 +36,6 @@
       "kind": "press",
       "region": "nepal",
       "image": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/07/52176.jpg"
-    },
-    {
-      "title": "Nepali glaciologist Mohan Bahadur Chand named in ‘Nature’s 10’ list",
-      "url": "https://kathmandupost.com/national/2026/12/07/nepali-glaciologist-mohan-bahadur-chand-named-in-nature-s-10-list",
-      "source": "Kathmandu Post",
-      "time": "2026-12-07T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/MohanChandViaYouthAllianceforEnvironment-1796664147.jpg"
     },
     {
       "title": "Himalaya Airlines cited for passenger data protection at UN meeting",

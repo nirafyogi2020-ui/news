@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:49:59.000Z",
+  "updated": "2026-12-09T09:44:44.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-09-auto-2026-12-09-cdbce2ad/",
+      "title": "बाढीले घर गुमेपछि विद्यालयमै आश्रय",
+      "time": "2026-12-09T09:44:44.000Z",
+      "summary": "बाल्यकाल बिताएको घर, खेलेको आँगन र परिवारसँग बिताएका क्षण एकैचोटि गुमाउँदाको पीडा कति गहिरो हुन्छ होला ! त्यसैमा विपद्ले घरसँगै विद्यालय जाने बाटोसमेत खोस्दा बालबालिकाको जीवन कति दुःखद बन्छ होला ! नुवाकोटको बेलकोटगढी नगरपालिका – ७ मा रहेको…",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2026-12-09-auto-2026-12-09-light-rain-snowfall-likely-in-himalayan-hilly-regions/",
       "title": "Light rain, snowfall likely in Himalayan, hilly regions",
