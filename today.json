@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-10T04:05:39.000Z",
+  "updated": "2026-12-11T02:07:13.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-11-ca406827",
+      "title": "बूढीगण्डकी बाढीका विस्थापितलाई अस्थायी आवास निर्माण सुरु",
+      "time": "2026-12-11T02:07:13.000Z",
+      "image": "https://www.khabarhub.com/wp-content/uploads/2026/12/badi-pidit-aastai-abash-400x220.jpeg",
+      "body": [
+        "गोरखा– बूढीगण्डकी बाढीका कारण विस्थापित जिल्लाका ७५ घर परिवारका लागि अन्तरिम आवास निर्माण सुरु भएको छ ।"
+      ],
+      "sources": [
+        {
+          "name": "Khabarhub",
+          "url": "https://khabarhub.com/2026/11/1056913/"
+        }
+      ],
+      "auto": true
+    },
+    {
+      "id": "auto-2026-12-11-weather-to-remain-cloudy-in-himalayan-regions-rain-and-snowf",
+      "title": "Weather to remain cloudy in Himalayan regions, rain and snowfall likely in Karnali and Sudurpashchim",
+      "time": "2026-12-11T01:38:17.000Z",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/09/rain-1-scaled.jpg",
+      "body": [
+        "KATHMANDU: Cloudy weather is expected to prevail across the Himalayan regions, including Karnali and Sudurpashchim provinces, today, with chances of rain and snowfall in several parts of the country, according to the Meteorological…"
+      ],
+      "sources": [
+        {
+          "name": "Nepalnews",
+          "url": "https://english.nepalnews.com/s/weather/weather-to-remain-cloudy-in-himalayan-regions-rain-and-snowfall-likely-in-karnali-and-sudurpashchim/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-10-phewa-dam-s-safety-comes-under-scrutiny-as-technical-assessm",
       "title": "Phewa dam’s safety comes under scrutiny as technical assessment begins",
