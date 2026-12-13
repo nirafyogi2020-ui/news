@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-12T14:33:24.000Z",
+  "updated": "2026-12-13T01:48:33.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-13-light-to-moderate-rain-and-snow-expected-across-country",
+      "title": "Light to moderate rain and snow expected across country",
+      "time": "2026-12-13T01:48:33.000Z",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/09/rain-1-scaled.jpg",
+      "body": [
+        "KATHMANDU: Generally cloudy weather is expected across the country today, with chances of light to moderate rainfall and snowfall accompanied by thunder and lightning in several areas."
+      ],
+      "sources": [
+        {
+          "name": "Nepalnews",
+          "url": "https://english.nepalnews.com/s/weather/light-to-moderate-rain-and-snow-expected-across-country/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-12-225e5934",
       "title": "भोटेकोशी बाढी प्रभावित क्षेत्रको पुन:निर्माणसँगै पर्यटन प्रवर्द्धन गर्ने निर्णय",
