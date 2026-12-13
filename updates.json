@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:48:33.000Z",
+  "updated": "2026-12-13T02:31:58.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-13-auto-2026-12-13-ba61a108/",
+      "title": "स्याङ्जामा विपद् प्रभावित ३३ परिवारलाई बीमा रकम भुक्तानी",
+      "time": "2026-12-13T02:31:58.000Z",
+      "summary": "२७ मंसिर, सल्यान । स्याङ्जाको शारदा नगरपालिकाले विपद्‍मा परेका ३३ घरपरिवारलाई क्षतिपूर्ति उपलब्ध गराएको छ । नगर प्रमुख प्रकाश भण्डारीका अनुसार कार्यक्रम सुरु भएयता हालसम्म करिब ३३ घरपरिवारले क्षतिपूर्ति प्राप्त गरेका छन् ।",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2026-12-13-auto-2026-12-13-light-to-moderate-rain-and-snow-expected-across-countr/",
       "title": "Light to moderate rain and snow expected across country",
