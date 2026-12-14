@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T02:27:32.000Z",
+  "updated": "2026-12-14T04:49:23.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-14-auto-2026-12-14-614e63a9/",
+      "title": "डढेलो निगरानी र विपद् उद्धारका लागि एथेन्समा चिनियाँ रोबोट कुकुर परिचालन",
+      "time": "2026-12-14T04:49:23.000Z",
+      "summary": "२८ मंसिर, एथेन्स । ग्रिसको राजधानी एथेन्सले डढेलोको जोखिम निगरानी, दुर्गम तथा जोखिमयुक्त क्षेत्रको निरीक्षण र आपत्कालीन उद्धार कार्यमा सघाउन चिनियाँ प्रविधिका ‘रोबोट कुकुर’ परिचालनमा ल्याएको छ ।",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2026-12-14-auto-2026-12-14-light-rain-and-snowfall-likely-today/",
       "title": "Light rain and snowfall likely today",
