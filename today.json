@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-14T00:51:27.000Z",
+  "updated": "2026-12-14T02:27:32.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-14-light-rain-and-snowfall-likely-today",
+      "title": "Light rain and snowfall likely today",
+      "time": "2026-12-14T02:27:32.000Z",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/06/MAUSAM.jpg",
+      "body": [
+        "KATHMANDU: The weather in the Himalayan region is currently generally cloudy, while the hilly region is partly cloudy. The Tarai areas of Bagmati and Gandaki provinces are also experiencing partial cloud cover."
+      ],
+      "sources": [
+        {
+          "name": "Nepalnews",
+          "url": "https://english.nepalnews.com/s/weather/light-rain-and-snowfall-likely-today-3/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-14-0a72b187",
       "title": "तुइन खोलामा सवारी रोकिने समय तालिका फेरियो, आजदेखि दुई चरणमा बन्द हुने",

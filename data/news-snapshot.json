@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T00:55:18.457Z",
+  "updated": "2026-12-14T02:36:01.262Z",
   "items": [
+    {
+      "title": "Light rain and snowfall likely today",
+      "url": "https://english.nepalnews.com/s/weather/light-rain-and-snowfall-likely-today-3/",
+      "source": "Nepalnews",
+      "time": "2026-12-14T02:27:32.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/06/MAUSAM.jpg"
+    },
     {
       "title": "तुइन खोलामा सवारी रोकिने समय तालिका फेरियो, आजदेखि दुई चरणमा बन्द हुने",
       "url": "https://www.onlinekhabar.com/2026/12/2076675/the-schedule-for-stopping-traffic-on-tuin-river-has-been-changed-it-will-be-closed-in-two-phases-from-today",
@@ -9,24 +18,6 @@
       "kind": "press",
       "region": "nepal",
       "image": "https://www.onlinekhabar.com/wp-content/uploads/2025/10/muglin-narayangadh-tuinkhola-8-1024x681.jpg"
-    },
-    {
-      "title": "लगातार ५ घन्टा बन्द हुँदै आएको नारायणगढ–मुग्लिन सडक अब बीचमा आधा घन्टा खुल्ने",
-      "url": "https://www.setopati.com/social/404772",
-      "source": "Setopati",
-      "time": "2026-12-14T00:43:54.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.setopati.com/uploads/posts/tuin-khola-1795918669.png"
-    },
-    {
-      "title": "हिउँदे वर्षापछि किसान उत्साहित, उत्पादन बढ्ने अपेक्षा",
-      "url": "https://khabarhub.com/2026/13/1057862/",
-      "source": "Khabarhub",
-      "time": "2026-12-13T16:51:18.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.khabarhub.com/wp-content/uploads/2025/12/tori-bari-chitwan-11-400x220.jpg"
     },
     {
       "title": "Grants for 2,588 beneficiaries approved",
@@ -90,15 +81,6 @@
       "kind": "press",
       "region": "nepal",
       "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/opinion/Bureaucratic%20Call%20Under%20Striped%20Light.png"
-    },
-    {
-      "title": "Nepse slips below 2,600 as turnover drops and selling pressure persists",
-      "url": "https://kathmandupost.com/money/2026/12/12/nepse-slips-below-2-600-as-turnover-drops-and-selling-pressure-persists",
-      "source": "Kathmandu Post",
-      "time": "2026-12-12T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/GeminiGeneratedImagex3x5isx3x5isx3x5-1797062040.jpg"
     },
     {
       "title": "Magnitude 4.3 earthquake: 7 km WNW of Dhārchula, India",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:51:27.000Z",
+  "updated": "2026-12-14T02:27:32.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-14-auto-2026-12-14-light-rain-and-snowfall-likely-today/",
+      "title": "Light rain and snowfall likely today",
+      "time": "2026-12-14T02:27:32.000Z",
+      "summary": "KATHMANDU: The weather in the Himalayan region is currently generally cloudy, while the hilly region is partly cloudy. The Tarai areas of Bagmati and Gandaki provinces are also experiencing partial cloud cover.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-14-auto-2026-12-14-0a72b187/",
       "title": "तुइन खोलामा सवारी रोकिने समय तालिका फेरियो, आजदेखि दुई चरणमा बन्द हुने",
