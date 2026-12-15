@@ -1,8 +1,98 @@
 {
-  "updated": "2026-12-14T05:05:32.871Z",
+  "updated": "2026-12-15T01:25:29.437Z",
   "items": [
     {
-      "title": "Earthquake in northwest China kills 39, trapping dozens",
+      "title": "Three months after Bhotekoshi floods, families face a winter in makeshift shelters",
+      "url": "https://kathmandupost.com/national/2026/12/15/three-months-after-bhotekoshi-floods-families-face-a-winter-in-makeshift-shelters",
+      "source": "Kathmandu Post",
+      "time": "2026-12-15T06:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/bhotekoshiflood-1797296422.jpg"
+    },
+    {
+      "title": "आज पाँच वटा संसदीय समितिको बैठक बस्दै",
+      "url": "https://www.onlinekhabar.com/2026/12/2077389/five-parliamentary-committees-are-meeting-today",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-15T01:18:26.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2025/09/sanghiya-samsad-sachibalaya-1024x512.jpg"
+    },
+    {
+      "title": "Govt advancing PPA for 50 hydro projects",
+      "url": "https://english.nepalnews.com/s/nation/govt-advancing-ppa-for-50-hydro-projects/",
+      "source": "Nepalnews",
+      "time": "2026-12-15T01:12:13.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/pm-offie-scaled-1.jpeg"
+    },
+    {
+      "title": "Minister Badi for integration of resources for post-Bhote Koshi flood recovery",
+      "url": "https://english.nepalnews.com/s/nation/minister-badi-for-integration-of-resources-for-post-bhote-koshi-flood-recovery/",
+      "source": "Nepalnews",
+      "time": "2026-12-14T15:54:20.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/BADI.jpg"
+    },
+    {
+      "title": "चीन भूकम्प अपडेट : ६१ जनाको मृत्यु, १२१ घाइते",
+      "url": "https://www.onlinekhabar.com/2026/12/2077256/china-earthquake-update-61-dead-121-injured",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-14T13:27:54.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/earthquake-in-china1-1024x599.jpg"
+    },
+    {
+      "title": "कक्षाकोठाबाटै हराएका बालकको खोजीमा प्रहरीको विशेष अभियान",
+      "url": "https://www.onlinekhabar.com/2026/12/2077250/police-launch-special-operation-to-search-for-missing-child-from-classroom",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-14T13:25:06.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Dhankuta.jpg"
+    },
+    {
+      "title": "What the floods left behind: survivors in Nepal search for hope among the ruins – in pictures",
+      "url": "https://www.theguardian.com/global-development/gallery/2026/dec/14/what-the-floods-left-behind-survivors-in-nepal-search-for-hope-among-the-ruins-in-pictures",
+      "source": "The Guardian",
+      "time": "2026-12-14T10:00:29.000Z",
+      "kind": "press",
+      "region": "global",
+      "image": "https://i.guim.co.uk/img/media/cd55a61f69370df11ff20347688d5517a95129e0/191_0_5685_4548/master/5685.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=54a222402cc8b2c0a7d4855958c3a98c"
+    },
+    {
+      "title": "Climate Justice must give people the means to tell their own stories",
+      "url": "https://english.onlinekhabar.com/climate-justice-people-own-stories.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-14T09:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/04-climbers-trekking-langtang-himalaya-nepal-gautam-dhimal-1024x683.jpg"
+    },
+    {
+      "title": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
+      "url": "https://kathmandupost.com/world/2026/12/14/rescue-teams-race-to-reach-50-miners-feared-trapped-after-coal-mine-explosion-in-eastern-india",
+      "source": "Kathmandu Post",
+      "time": "2026-12-14T06:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/GOMXDPQVKRNYTK3QR4QCLONRSY-1797260511.jpg"
+    },
+    {
+      "title": "Why Nepal cannot afford to miss out on AI data centres",
+      "url": "https://kathmandupost.com/columns/2026/12/14/why-nepal-cannot-afford-to-miss-out-on-ai-data-centres",
+      "source": "Kathmandu Post",
+      "time": "2026-12-14T06:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/WhatsAppImage20261210at184100-1796949950.jpg"
+    },
+    {
+      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
       "url": "https://kathmandupost.com/world/2026/12/14/earthquake-in-northwest-china-kills-39-trapping-dozens",
       "source": "Kathmandu Post",
       "time": "2026-12-14T06:15:00.000Z",
@@ -20,58 +110,13 @@
       "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/nepvscanada141220260403361000x0-1797217906.jpg"
     },
     {
-      "title": "डढेलो निगरानी र विपद् उद्धारका लागि एथेन्समा चिनियाँ रोबोट कुकुर परिचालन",
-      "url": "https://www.onlinekhabar.com/2026/12/2076797/chinese-robot-dogs-deployed-in-athens-for-fire-monitoring-and-disaster-relief",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-14T04:49:23.000Z",
-      "kind": "press",
+      "title": "नागरिकको गुनासो सम्बोधनमा थप संवेदनशील भई कार्य गर्नुपर्ने - प्रहरी महानिरीक्षक डा. मनोज कुमार केसी",
+      "url": "https://nepalpolice.gov.np/ne/news/11059/",
+      "source": "Nepal Police",
+      "time": "2026-12-14T12:00:00+05:45",
+      "kind": "official",
       "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/robort-1024x599.jpg"
-    },
-    {
-      "title": "Hydro rebuild cost after flood over Rs. 218B",
-      "url": "https://risingnepaldaily.com/news/89747",
-      "source": "The Rising Nepal",
-      "time": "2026-12-14T03:11:18.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://risingnepaldaily.com/storage/media/113545/Untitled-1.jpg"
-    },
-    {
-      "title": "Light rain and snowfall likely today",
-      "url": "https://english.nepalnews.com/s/weather/light-rain-and-snowfall-likely-today-3/",
-      "source": "Nepalnews",
-      "time": "2026-12-14T02:27:32.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/06/MAUSAM.jpg"
-    },
-    {
-      "title": "तुइन खोलामा सवारी रोकिने समय तालिका फेरियो, आजदेखि दुई चरणमा बन्द हुने",
-      "url": "https://www.onlinekhabar.com/2026/12/2076675/the-schedule-for-stopping-traffic-on-tuin-river-has-been-changed-it-will-be-closed-in-two-phases-from-today",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-14T00:51:27.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2025/10/muglin-narayangadh-tuinkhola-8-1024x681.jpg"
-    },
-    {
-      "title": "Grants for 2,588 beneficiaries approved",
-      "url": "https://english.nepalnews.com/s/nation/grants-for-2588-beneficiaries-approved/",
-      "source": "Nepalnews",
-      "time": "2026-12-13T16:18:20.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/05/PMO.jpg"
-    },
-    {
-      "title": "DNA tests identify 30 Bhotekoshi Flood victims as bodies are handed over to families",
-      "url": "https://english.onlinekhabar.com/dna-tests-identify-30-bhotekoshi-flood-victims-as-bodies-are-handed-over-to-families.html",
-      "source": "Onlinekhabar",
-      "time": "2026-12-13T11:36:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Bhotekoshi-dead-body-1.jpg"
+      "image": null
     },
     {
       "title": "IMF approves $105 million in emergency support for Nepal's flood recovery",
@@ -81,15 +126,6 @@
       "kind": "press",
       "region": "nepal",
       "image": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/13/52253.jpg"
-    },
-    {
-      "title": "If you’re a woman in danger in Nepal, don’t dial 100—hit record",
-      "url": "https://kathmandupost.com/columns/2026/12/13/if-you-re-a-woman-in-danger-in-nepal-don-t-dial-100-hit-record",
-      "source": "Kathmandu Post",
-      "time": "2026-12-13T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/opinion/Bureaucratic%20Call%20Under%20Striped%20Light.png"
     },
     {
       "title": "Magnitude 4.3 earthquake: 7 km WNW of Dhārchula, India",
@@ -270,15 +306,6 @@
       "kind": "press",
       "region": "global",
       "image": "https://i.guim.co.uk/img/media/cac9c9eee7255c0e34d290102b336ca6ae2c1373/245_17_1599_1278/master/1599.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fd684bb4348bf9fefb7e527aaf5f7ce7"
-    },
-    {
-      "title": "The Guardian view on the Nepal-Tibet floods: a spur to action on climate | Editorial",
-      "url": "https://www.theguardian.com/commentisfree/2026/sep/17/the-guardian-view-on-the-nepal-tibet-floods-a-spur-to-action-on-climate",
-      "source": "The Guardian",
-      "time": "2026-09-17T17:47:01.000Z",
-      "kind": "press",
-      "region": "global",
-      "image": "https://i.guim.co.uk/img/media/e0e2f2595d4233027087d2600742031e5c08e457/165_0_4568_3654/master/4568.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=467b32d6f6b7591eb39c21dd9ceeef16"
     }
   ]
 }
