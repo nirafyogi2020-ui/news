@@ -1,9 +1,135 @@
 {
-  "updated": "2026-12-15T03:16:02.207Z",
+  "updated": "2026-12-16T04:21:00.226Z",
   "items": [
     {
-      "title": "Three months after Bhotekoshi floods, families face a winter in makeshift shelters",
-      "url": "https://kathmandupost.com/national/2026/12/15/three-months-after-bhotekoshi-floods-families-face-a-winter-in-makeshift-shelters",
+      "title": "India coal mine blast death toll rises to 8; army joins rescue effort",
+      "url": "https://kathmandupost.com/world/2026/12/16/india-coal-mine-blast-death-toll-rises-to-8-army-joins-rescue-effort",
+      "source": "Kathmandu Post",
+      "time": "2026-12-16T06:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "निकुञ्ज संरक्षणमा खटिएका सेनाले पाएनन् आधारभूत सुविधा",
+      "url": "https://khabarhub.com/2026/16/1058714/",
+      "source": "Khabarhub",
+      "time": "2026-12-16T04:19:42.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://www.khabarhub.com/wp-content/uploads/2024/12/chitawan-national-park-400x220.jpg"
+    },
+    {
+      "title": "Hot wires in our cold mountains",
+      "url": "https://english.onlinekhabar.com/data-centre-and-climate-change.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-16T04:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "'विदेशको पीडा सम्झँदा अझै मन भक्कानिन्छ’",
+      "url": "https://www.setopati.com/social/404935",
+      "source": "Setopati",
+      "time": "2026-12-16T03:31:03.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "कानुनसहित चारवटा समितिको बैठक बस्दै",
+      "url": "https://khabarhub.com/2026/16/1058696/",
+      "source": "Khabarhub",
+      "time": "2026-12-16T03:19:27.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://www.khabarhub.com/wp-content/uploads/2021/07/Sanghiya-Samsad-Sachibalaya-400x220.png"
+    },
+    {
+      "title": "Trilateral Mechanism To Save Himalayas",
+      "url": "https://risingnepaldaily.com/news/89836",
+      "source": "The Rising Nepal",
+      "time": "2026-12-16T03:11:23.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Pokhara to host Dragon Boat Race, Int’l Mountain Running Competition on December 19-20",
+      "url": "https://english.nepalnews.com/s/sports/pokhara-to-host-dragon-boat-race-intl-mountain-running-competition-on-december-19-20/",
+      "source": "Nepalnews",
+      "time": "2026-12-16T01:38:16.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Rain, snowfall likely in Himalayan regions today",
+      "url": "https://english.nepalnews.com/s/weather/rain-snowfall-likely-in-himalayan-regions-today/",
+      "source": "Nepalnews",
+      "time": "2026-12-16T01:28:39.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "आज चार वटा संसदीय समितिको बैठक बस्दै",
+      "url": "https://www.onlinekhabar.com/2026/12/2078051/four-parliamentary-committees-are-meeting-today-3",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-16T00:41:30.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "पश्चिम बंगालको एक कोइला खानीमा विष्फोट, ४० घण्टादेखि सुरुङभित्र फसे ५७ मजदुर",
+      "url": "https://www.onlinekhabar.com/2026/12/2077983/explosion-in-a-coal-mine-in-west-bengal-57-workers-trapped-inside-a-tunnel-for-40-hours",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-15T15:04:16.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "वायु प्रदूषणसम्बन्धी राष्ट्रिय कार्ययोजना कार्यान्वयन गर्न सरोकारवालाहरूको माग",
+      "url": "https://www.onlinekhabar.com/2026/12/2077975/stakeholders-demand-implementation-of-national-action-plan-on-air-pollution",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-15T14:59:10.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "रोल्पाबाट हर्क साम्पाङको प्रश्न- भोटेकोशी बाढीपीडितले राहत पाउनुपर्दैन ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2077962/hark-sampangs-question-from-rolpa-shouldnt-the-bhotekoshi-flood-victims-receive-relief",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-15T14:26:29.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment",
+      "url": "https://english.onlinekhabar.com/mp-acharya-urges-government-to-finalise-new-rasuwagadhi-border-crossing-and-highway-alignment.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-15T08:10:23.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Beni Bazaar Protection Project moves forward after flood damage",
+      "url": "https://english.onlinekhabar.com/beni-bazaar-protection-project-moves-forward-after-flood-damage.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-15T08:02:03.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
+      "url": "https://kathmandupost.com/world/2026/12/15/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast",
       "source": "Kathmandu Post",
       "time": "2026-12-15T06:15:00.000Z",
       "kind": "press",
@@ -11,94 +137,22 @@
       "image": null
     },
     {
-      "title": "पाँच संसदीय समितिको बैठक बस्दै",
-      "url": "https://www.setopati.com/politics/404863",
-      "source": "Setopati",
-      "time": "2026-12-15T03:14:43.000Z",
+      "title": "Snow and ice disrupt air and road links to Humla",
+      "url": "https://kathmandupost.com/national/2026/12/15/snow-and-ice-disrupt-air-and-road-links-to-humla",
+      "source": "Kathmandu Post",
+      "time": "2026-12-15T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
       "image": null
     },
     {
-      "title": "बाढीले क्षतिग्रस्त टिमुरे स्वास्थ्यचौकी सञ्चालनमा",
-      "url": "https://khabarhub.com/2026/15/1058295/",
-      "source": "Khabarhub",
-      "time": "2026-12-15T03:07:00.000Z",
+      "title": "Govt opens PPA process for 50 hydropower projects",
+      "url": "https://thehimalayantimes.com/kathmandu/govt-opens-ppa-process-for-50-hydropower-projects",
+      "source": "The Himalayan Times",
+      "time": "2026-12-15T05:13:48.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.khabarhub.com/wp-content/uploads/2026/12/timure-1-400x220.jpg"
-    },
-    {
-      "title": "बाढीबाट क्षतिग्रस्त बेनी बजार संरक्षण योजना अघि बढ्यो",
-      "url": "https://www.onlinekhabar.com/2026/12/2077445/flood-damaged-beni-bazaar-conservation-plan-moves-forward",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-15T03:02:19.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "अर्थसहित पाँचवटा संसदीय समितिको बैठक बस्दै",
-      "url": "https://khabarhub.com/2026/15/1058298/",
-      "source": "Khabarhub",
-      "time": "2026-12-15T02:45:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.khabarhub.com/wp-content/uploads/2021/07/Sanghiya-Samsad-Sachibalaya-400x220.png"
-    },
-    {
-      "title": "बाढीले क्षतिग्रस्त बेनी बजारको संरक्षण योजना अघि बढ्यो",
-      "url": "https://khabarhub.com/2026/15/1058286/",
-      "source": "Khabarhub",
-      "time": "2026-12-15T01:48:33.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.khabarhub.com/wp-content/uploads/2026/12/beni-bazar-400x220.jpg"
-    },
-    {
-      "title": "आज पाँच वटा संसदीय समितिको बैठक बस्दै",
-      "url": "https://www.onlinekhabar.com/2026/12/2077389/five-parliamentary-committees-are-meeting-today",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-15T01:18:26.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "Govt advancing PPA for 50 hydro projects",
-      "url": "https://english.nepalnews.com/s/nation/govt-advancing-ppa-for-50-hydro-projects/",
-      "source": "Nepalnews",
-      "time": "2026-12-15T01:12:13.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "Minister Badi for integration of resources for post-Bhote Koshi flood recovery",
-      "url": "https://english.nepalnews.com/s/nation/minister-badi-for-integration-of-resources-for-post-bhote-koshi-flood-recovery/",
-      "source": "Nepalnews",
-      "time": "2026-12-14T15:54:20.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "चीन भूकम्प अपडेट : ६१ जनाको मृत्यु, १२१ घाइते",
-      "url": "https://www.onlinekhabar.com/2026/12/2077256/china-earthquake-update-61-dead-121-injured",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-14T13:27:54.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "कक्षाकोठाबाटै हराएका बालकको खोजीमा प्रहरीको विशेष अभियान",
-      "url": "https://www.onlinekhabar.com/2026/12/2077250/police-launch-special-operation-to-search-for-missing-child-from-classroom",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-14T13:25:06.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
+      "image": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/15/52277.jpg"
     },
     {
       "title": "What the floods left behind: survivors in Nepal search for hope among the ruins – in pictures",
@@ -108,51 +162,6 @@
       "kind": "press",
       "region": "global",
       "image": "https://i.guim.co.uk/img/media/cd55a61f69370df11ff20347688d5517a95129e0/191_0_5685_4548/master/5685.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=54a222402cc8b2c0a7d4855958c3a98c"
-    },
-    {
-      "title": "Climate Justice must give people the means to tell their own stories",
-      "url": "https://english.onlinekhabar.com/climate-justice-people-own-stories.html",
-      "source": "Onlinekhabar",
-      "time": "2026-12-14T09:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "Rescue teams race to reach 50 miners feared trapped after coal mine explosion in eastern India",
-      "url": "https://kathmandupost.com/world/2026/12/14/rescue-teams-race-to-reach-50-miners-feared-trapped-after-coal-mine-explosion-in-eastern-india",
-      "source": "Kathmandu Post",
-      "time": "2026-12-14T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "Why Nepal cannot afford to miss out on AI data centres",
-      "url": "https://kathmandupost.com/columns/2026/12/14/why-nepal-cannot-afford-to-miss-out-on-ai-data-centres",
-      "source": "Kathmandu Post",
-      "time": "2026-12-14T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "Earthquake in northwest China kills at least 61, damages thousands of houses",
-      "url": "https://kathmandupost.com/world/2026/12/14/earthquake-in-northwest-china-kills-39-trapping-dozens",
-      "source": "Kathmandu Post",
-      "time": "2026-12-14T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "Canada elect to bat against Nepal in World Cup Qualifier Play-Off",
-      "url": "https://kathmandupost.com/cricket/2026/12/14/canada-elect-to-bat-against-nepal-in-world-cup-qualifier-play-off",
-      "source": "Kathmandu Post",
-      "time": "2026-12-14T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
     },
     {
       "title": "नागरिकको गुनासो सम्बोधनमा थप संवेदनशील भई कार्य गर्नुपर्ने - प्रहरी महानिरीक्षक डा. मनोज कुमार केसी",
@@ -261,15 +270,6 @@
       "kind": "press",
       "region": "nepal",
       "image": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/11/17/51818.jpeg"
-    },
-    {
-      "title": "Beyond hydropower: Rethinking Nepal's energy security after the Bhotekoshi disaster",
-      "url": "https://thehimalayantimes.com/business/beyond-hydropower-rethinking-nepals-energy-security-after-the-bhotekoshi-disaster",
-      "source": "The Himalayan Times",
-      "time": "2026-11-17T04:58:25.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/11/17/51814.JPG"
     },
     {
       "title": "Magnitude 4.6 earthquake: 81 km NW of Mangan, India",

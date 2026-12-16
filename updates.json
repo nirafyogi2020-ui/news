@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:07:00.000Z",
+  "updated": "2026-12-16T04:19:42.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,33 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-16-auto-2026-12-16-caedc938/",
+      "title": "निकुञ्ज संरक्षणमा खटिएका सेनाले पाएनन् आधारभूत सुविधा",
+      "time": "2026-12-16T04:19:42.000Z",
+      "summary": "चितवन– चितवन राष्ट्रिय निकुञ्जको संरक्षणमा खटिएका नेपाली सेनाका सुरक्षाकर्मीले सञ्चार नेटवर्क, विद्युत्, खानेपानी र आपत्कालीन उद्धारका लागि एम्बुलेन्सजस्ता आधारभूत सुविधाको अभावमा काम गर्नुपरेको छ ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-16-auto-2026-12-16-80d90171/",
+      "title": "कानुनसहित चारवटा समितिको बैठक बस्दै",
+      "time": "2026-12-16T03:19:27.000Z",
+      "summary": "काठमाडौँ– संघीय संसद अन्तर्गत रहेका विभिन्न चारवटा समितिको बैठक बस्दैछ ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-16-auto-2026-12-16-rain-snowfall-likely-in-himalayan-regions-today/",
+      "title": "Rain, snowfall likely in Himalayan regions today",
+      "time": "2026-12-16T01:28:39.000Z",
+      "summary": "KATHMANDU: Himalayan regions across the country are likely to receive light rain and snowfall today due to the partial influence of westerly winds, with generally cloudy conditions expected in high-altitude areas.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-15-auto-2026-12-15-824d7a5a/",
       "title": "बाढीले क्षतिग्रस्त टिमुरे स्वास्थ्यचौकी सञ्चालनमा",
