@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T05:18:53.000Z",
+  "updated": "2026-12-17T01:49:42.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,33 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-17-auto-2026-12-17-rain-and-snow-likely-in-himalayan-regions/",
+      "title": "Rain and snow likely in Himalayan Regions",
+      "time": "2026-12-17T01:49:42.000Z",
+      "summary": "KATHMANDU: The Himalayan region of the country is expected to experience generally cloudy conditions today, while the Hilly region will remain partly cloudy. Most other areas are likely to see mainly fair weather.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-17-auto-2026-12-17-71d5abbf/",
+      "title": "सिरियामा इजरायली सेनाको आक्रमण, चार नेपाली शान्ति सैनिकको मृत्यु",
+      "time": "2026-12-17T01:18:55.000Z",
+      "summary": "काठमाडौँ– दक्षिणी सिरियाको गोलान हाइट्सस्थित संयुक्त राष्ट्रसंघीय शान्ति सैनिकको शिविरमा इजरायली सेनाले गरेको तोप आक्रमणमा चार नेपाली शान्ति सैनिकको मृत्यु भएको छ ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-17-auto-2026-12-17-the-global-oil-slump-has-yet-to-reach-nepal-s-petrol-p/",
+      "title": "The global oil slump has yet to reach Nepal’s petrol pumps",
+      "time": "2026-12-17T01:15:00.000Z",
+      "summary": "Kathmandu, December 17 For motorists filling their tanks in Nepal, the falling price of oil in the international market has brought little relief.",
+      "sources": [
+        "Onlinekhabar"
+      ]
+    },
     {
       "url": "/updates/2026-12-16-auto-2026-12-16-2d88fcf6/",
       "title": "भोटेकोशी–रसुवा बाढी प्रभावितको अवस्था : सुरक्षित घर न वैकल्पिक बास",
