@@ -1,68 +1,86 @@
 {
-  "updated": "2026-12-18T10:19:30.177Z",
+  "updated": "2026-12-19T01:20:49.341Z",
   "items": [
     {
-      "title": "विपद् व्यवस्थापन कोषमा थप १ अर्ब निकासा",
-      "url": "https://khabarhub.com/2026/18/1059503/",
+      "title": "Partly cloudy weather predicted in three provinces",
+      "url": "https://english.nepalnews.com/s/weather/partly-cloudy-weather-predicted-in-three-provinces/",
+      "source": "Nepalnews",
+      "time": "2026-12-19T01:08:09.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/day_2_1797595814603.png"
+    },
+    {
+      "title": "बाढी प्रभावितका समस्या समाधानमा कुनै कमजोरी हुन दिँदैनौँ : गृहमन्त्री गुरुङ",
+      "url": "https://khabarhub.com/2026/18/1059630/",
       "source": "Khabarhub",
-      "time": "2026-12-18T10:17:12.000Z",
+      "time": "2026-12-18T16:42:06.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.khabarhub.com/wp-content/uploads/2026/12/pmo-400x220.jpg"
+      "image": "https://www.khabarhub.com/wp-content/uploads/2026/04/sudhan-gurung-400x220.jpg"
     },
     {
-      "title": "लगानी सम्मेलनपिच्छे कानुन फेरिन्छन्, लगानीकर्ताको विश्वास किन फेरिँदैन?",
-      "url": "https://www.setopati.com/opinion/405151",
-      "source": "Setopati",
-      "time": "2026-12-18T09:42:00.000Z",
+      "title": "Authority claims continuous relief distribution for Rasuwa-Bhote Koshi flood victims",
+      "url": "https://english.nepalnews.com/s/nation/authority-claims-continuous-relief-distribution-for-rasuwa-bhote-koshi-flood-victims/",
+      "source": "Nepalnews",
+      "time": "2026-12-18T16:18:16.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.setopati.com/uploads/posts/semanta-dahal-1797586201.jpeg"
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/08/NDRRMA.jpg"
     },
     {
-      "title": "West Bengal coal mine accident death toll reaches 42, 20 still trapped",
-      "url": "https://english.onlinekhabar.com/west-bengal-coal-mine-accident-death-toll-reaches-42-20-still-trapped.html",
-      "source": "Onlinekhabar",
-      "time": "2026-12-18T08:17:44.000Z",
+      "title": "OPMCM makes public weekly progress details",
+      "url": "https://english.nepalnews.com/s/nation/opmcm-makes-public-weekly-progress-details/",
+      "source": "Nepalnews",
+      "time": "2026-12-18T16:15:13.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/West-bengal-khani-accident-1024x599-1.jpg"
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/05/PMO.jpg"
     },
     {
-      "title": "14th Nepal Human Rights International Film Festival begins today",
-      "url": "https://english.onlinekhabar.com/14th-nepal-human-rights-international-film-festival-begins-today.html",
-      "source": "Onlinekhabar",
-      "time": "2026-12-18T08:09:03.000Z",
+      "title": "Special vaccination campaign in floods-hit areas of Dhading",
+      "url": "https://risingnepaldaily.com/news/89931",
+      "source": "The Rising Nepal",
+      "time": "2026-12-18T16:01:59.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/film-mahotsab-1024x529-1.jpg"
+      "image": "https://risingnepaldaily.com/storage/media/113764/vaccination.jfif"
     },
     {
-      "title": "पश्चिम बंगालको कोइलाखानी दुर्घटना : थप ६ जनाको शव फेला, मृतकको संख्या ४२ पुग्यो",
-      "url": "https://www.onlinekhabar.com/2026/12/2079863/west-bengal-coal-mine-accident-6-more-bodies-found-death-toll-reaches-42",
+      "title": "हुम्लामा तुइनबाट कर्णाली नदीमा खसेर एक जनाको मृत्यु",
+      "url": "https://khabarhub.com/2026/18/1059622/",
+      "source": "Khabarhub",
+      "time": "2026-12-18T15:11:09.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://www.khabarhub.com/wp-content/uploads/2026/12/bise-nepali-400x220.jpg"
+    },
+    {
+      "title": "Over Rs 18.98 billion collected in prime minister disaster relief fund",
+      "url": "https://english.nepalnews.com/s/nation/over-rs-18-98-billion-collected-in-prime-minister-disaster-relief-fund/",
+      "source": "Nepalnews",
+      "time": "2026-12-18T14:44:53.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/aryal-1-1.jpg"
+    },
+    {
+      "title": "कोइला खानी विस्फोटमा ज्यान गुमाउनेको सङ्ख्या ४२ पुग्यो : उद्धार कार्य जारी",
+      "url": "https://www.onlinekhabar.com/2026/12/2080100/death-toll-in-coal-mine-explosion-reaches-42-rescue-operations-continue",
       "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-18T07:50:22.000Z",
+      "time": "2026-12-18T11:57:57.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/West-bengal-khani-accident-1024x599.jpg"
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/india-koilakhani-1024x500.jpg"
     },
     {
-      "title": "नेपाल मानव अधिकार अन्तर्राष्ट्रिय चलचित्र महोत्सव आजबाट",
-      "url": "https://www.onlinekhabar.com/2026/12/2079871/nepal-human-rights-international-film-festival-from-today",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-18T07:49:35.000Z",
+      "title": "Death toll in India coal mine blast rises to 42 as rescue hopes fade",
+      "url": "https://kathmandupost.com/world/2026/12/18/death-toll-in-india-coal-mine-blast-rises-to-42-as-rescue-hopes-fade",
+      "source": "Kathmandu Post",
+      "time": "2026-12-18T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/film-mahotsab-1024x529.jpg"
-    },
-    {
-      "title": "हिमालयको जलवायु संकट विश्वको साझा चुनौती भएको निष्कर्ष",
-      "url": "https://www.onlinekhabar.com/2026/12/2079804/conclusion-the-himalayan-climate-crisis-is-a-common-challenge-for-the-world",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-18T07:06:25.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/jalabayu.jpg"
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/STFSDN5JOFNGBLHI7L76R2WWFI-1797587537.jpg"
     },
     {
       "title": "Human skeletal remains found at 15 sites during flood cleanup",
@@ -72,24 +90,6 @@
       "kind": "press",
       "region": "nepal",
       "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/Untitled1-1797559762.jpg"
-    },
-    {
-      "title": "Dropati Kumari’s three children return to school after three months",
-      "url": "https://kathmandupost.com/national/2026/12/17/dropati-kumari-s-three-children-return-to-school-after-three-months",
-      "source": "Kathmandu Post",
-      "time": "2026-12-17T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/children171220261125151000x0-1797505557.jpg"
-    },
-    {
-      "title": "Tatopani border crossing remains shut despite scheduled reopening",
-      "url": "https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening",
-      "source": "Kathmandu Post",
-      "time": "2026-12-17T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/tatopani-1797485566.jpg"
     },
     {
       "title": "Govt opens PPA process for 50 hydropower projects",

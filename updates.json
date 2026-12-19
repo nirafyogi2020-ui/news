@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:17:12.000Z",
+  "updated": "2026-12-19T01:08:09.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-19-auto-2026-12-19-partly-cloudy-weather-predicted-in-three-provinces/",
+      "title": "Partly cloudy weather predicted in three provinces",
+      "time": "2026-12-19T01:08:09.000Z",
+      "summary": "KATHMANDU: Partly cloudy conditions will prevail in Lumbini, Karnali and Sudurpaschim provinces, according to the Weather Forecasting Division. The weather will remain mainly fair in the remaining regions.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-18-auto-2026-12-18-ac257810/",
       "title": "विपद् व्यवस्थापन कोषमा थप १ अर्ब निकासा",
