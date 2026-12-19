@@ -3874,5 +3874,25 @@
     "height": 800,
     "hash": "255ac9d2f0c2",
     "card": "updates-2026-12-19-auto-2026-12-19-partly-cloudy-weather-predicted-in-three-provinces-800.jpg"
+  },
+  "updates-2026-12-19-auto-2026-12-19-150600f1": {
+    "file": "updates-2026-12-19-auto-2026-12-19-150600f1.jpg",
+    "type": "image/jpeg",
+    "credit": "Khabarhub",
+    "article": "https://khabarhub.com/2026/19/1059716/",
+    "width": 1200,
+    "height": 712,
+    "hash": "0176e7dc920d",
+    "card": "updates-2026-12-19-auto-2026-12-19-150600f1-800.jpg"
+  },
+  "updates-2026-12-19-auto-2026-12-19-flood-survivors-still-waiting": {
+    "file": "updates-2026-12-19-auto-2026-12-19-flood-survivors-still-waiting.jpg",
+    "type": "image/jpeg",
+    "credit": "Nepal News",
+    "article": "https://english.nepalnews.com/s/long-reads/flood-survivors-still-waiting/",
+    "width": 1400,
+    "height": 788,
+    "hash": "8234ce725614",
+    "card": "updates-2026-12-19-auto-2026-12-19-flood-survivors-still-waiting-800.jpg"
   }
 }

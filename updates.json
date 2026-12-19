@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:08:09.000Z",
+  "updated": "2026-12-19T06:47:19.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,24 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-19-auto-2026-12-19-150600f1/",
+      "title": "बाढीपीडितलाई न्यानो राहत वितरण गर्न निर्देशन",
+      "time": "2026-12-19T06:47:19.000Z",
+      "summary": "काठमाडौँ– राष्ट्रिय विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन प्राधिकरणले भोटेकोशी बाढीका कारण निजी आवास गुमाएका परिवारलाई बुधबारसम्म ‘न्यानो राहत’ वितरण गर्न सम्बन्धित जिल्ला प्रशासन कार्यालय र स्थानीय तहलाई निर्देशन दिएको छ ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-19-auto-2026-12-19-flood-survivors-still-waiting/",
+      "title": "Flood survivors still waiting",
+      "time": "2026-12-19T06:46:58.000Z",
+      "summary": "The promises were made before the festivals, when the government said flood-displaced families would soon have homes again. Infrastructure Minister Sunil Lamsal pledged to resettle them, if possible, before Dashain.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-19-auto-2026-12-19-partly-cloudy-weather-predicted-in-three-provinces/",
       "title": "Partly cloudy weather predicted in three provinces",
