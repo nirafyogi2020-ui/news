@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T03:16:20.000Z",
+  "updated": "2026-12-21T04:30:01.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -113,6 +113,15 @@
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
     {
+      "url": "/updates/2026-12-21-auto-2026-12-21-temporary-road-opened-across-budhigandaki-river-using-/",
+      "title": "Temporary road opened across Budhigandaki river using hume pipes",
+      "time": "2026-12-21T04:30:01.000Z",
+      "summary": "KATHMANDU: A temporary road has been established across the Budhigandaki river at Soti in Aarughat Rural Municipality-3, Gorkha, to allow vehicles to cross.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
+    {
       "url": "/updates/2026-12-21-auto-2026-12-21-f24238e0/",
       "title": "३० रुपैयाँ विद्युत् महसुल बुझाउन ७०० खर्च गर्नुपर्ने बाध्यता हट्यो, शारदाका ७२०० घरधुरीलाई राहत",
       "time": "2026-12-21T03:16:20.000Z",
@@ -128,15 +137,6 @@
       "summary": "KATHMANDU: Farmers in the lower region of Mustang have faced significant losses due to wildlife attacks over the past five fiscal years.",
       "sources": [
         "Nepalnews"
-      ]
-    },
-    {
-      "url": "/updates/2026-12-21-auto-2026-12-21-e913163b/",
-      "title": "पूर्वाधार विकाससहित चारवटा समितिको बैठक बस्दै",
-      "time": "2026-12-21T02:16:42.000Z",
-      "summary": "काठमाडौँ– संघीय संसद अन्तर्गत रहेका विभिन्न चारवटा समितिको बैठक बस्दैछ ।",
-      "sources": [
-        "Khabarhub"
       ]
     },
     {
