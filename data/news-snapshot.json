@@ -1,104 +1,149 @@
 {
-  "updated": "2026-12-21T04:46:57.743Z",
+  "updated": "2026-12-22T06:18:25.707Z",
   "items": [
     {
-      "title": "Families prepare for worst as India coal mine rescue enters final phase",
-      "url": "https://kathmandupost.com/world/2026/12/21/families-prepare-for-worst-as-india-coal-mine-rescue-enters-final-phase",
+      "title": "Families’ patience wears thin as India coal mine rescue enters 10th day",
+      "url": "https://kathmandupost.com/world/2026/12/22/families-patience-wears-thin-as-india-coal-mine-rescue-enters-10th-day",
+      "source": "Kathmandu Post",
+      "time": "2026-12-22T06:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Bhotekoshi flood survivors need a resettlement deadline before winter deepens",
+      "url": "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens",
+      "source": "Kathmandu Post",
+      "time": "2026-12-22T06:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Opposition seeks two-week parliamentary session, RSP wants it shortened",
+      "url": "https://kathmandupost.com/politics/2026/12/22/opposition-seeks-two-week-parliamentary-session-rsp-wants-it-shortened",
+      "source": "Kathmandu Post",
+      "time": "2026-12-22T06:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "No site approved yet for AI data centre, says PM’s Office",
+      "url": "https://english.onlinekhabar.com/no-site-yet-for-ai-data-centre.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-22T06:08:41.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "78 flood-affected families to get housing and livelihood grants in Gorkha",
+      "url": "https://english.nepalnews.com/s/nation/78-flood-affected-families-to-get-housing-and-livelihood-grants-in-gorkha/",
+      "source": "Nepalnews",
+      "time": "2026-12-22T05:57:24.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Indonesia seeds clouds hoping to limit floods, landslides",
+      "url": "https://risingnepaldaily.com/news/90057",
+      "source": "The Rising Nepal",
+      "time": "2026-12-22T04:58:17.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Govt denies plans to set up AI data centre in Manang, Mustang",
+      "url": "https://english.onlinekhabar.com/govt-denies-ai-data-centre-manang-mustang.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-22T04:52:23.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Six Parliamentary Committees to Meet Today, Bill Discussions on Agenda",
+      "url": "https://english.nepalnews.com/s/politics/six-parliamentary-committees-to-meet-today-bill-discussions-on-agenda/",
+      "source": "Nepalnews",
+      "time": "2026-12-22T02:20:38.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Cloudy conditions expected in Himalayan regions",
+      "url": "https://english.nepalnews.com/s/weather/cloudy-conditions-expected-in-himalayan-regions/",
+      "source": "Nepalnews",
+      "time": "2026-12-22T01:38:36.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "आज ६ वटा संसदीय समितिको बैठक बस्दै",
+      "url": "https://www.onlinekhabar.com/2026/12/2081954/six-parliamentary-committees-are-meeting-today-2",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-22T00:54:53.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "हिउँदमा बिजुली नपुग्ने थाहा थियो, विकल्प नखोजी प्राधिकरणले लोडसेडिङ गरिदियो",
+      "url": "https://www.onlinekhabar.com/2026/12/2081765/load-shedding-in-the-capital-as-neas-estimates-do-not-match",
+      "source": "Onlinekhabar (Nepali)",
+      "time": "2026-12-21T16:19:43.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "Home Minister Gurung visits Bhote Koshi flood-hit areas in Trishuli",
+      "url": "https://english.nepalnews.com/s/politics/home-minister-gurung-visits-bhote-koshi-flood-hit-areas-in-trishuli/",
+      "source": "Nepalnews",
+      "time": "2026-12-21T16:14:29.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": null
+    },
+    {
+      "title": "DNA tests help identify 54 Bhotekoshi victims",
+      "url": "https://kathmandupost.com/health/2026/12/21/dna-tests-help-identify-54-bhotekoshi-victims",
       "source": "Kathmandu Post",
       "time": "2026-12-21T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/ONWT2M6QZBLH3LSWDWYWLLNYUQ-1797816874.jpg"
+      "image": null
     },
     {
-      "title": "Weary of relief camps, flood survivors have returned to their ruined neighbourhood",
-      "url": "https://kathmandupost.com/national/2026/12/21/weary-of-relief-camps-flood-survivors-have-returned-to-their-ruined-neighbourhood",
+      "title": "Thailand rescues 240 migrants from island camps, probes human trafficking ring",
+      "url": "https://kathmandupost.com/world/2026/12/21/thailand-rescues-240-migrants-from-island-camps-probes-human-trafficking-ring",
       "source": "Kathmandu Post",
       "time": "2026-12-21T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/dispalcedmain-1797817222.jpg"
+      "image": null
     },
     {
-      "title": "Temporary road opened across Budhigandaki river using hume pipes",
-      "url": "https://english.nepalnews.com/s/nation/temporary-road-opened-across-budhigandaki-river-using-hume-pipes/",
-      "source": "Nepalnews",
-      "time": "2026-12-21T04:30:01.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/202612210932-1941e67e-9b66-4d1c-9918-b31f61100d63_medium.jpeg"
-    },
-    {
-      "title": "३० रुपैयाँ विद्युत् महसुल बुझाउन ७०० खर्च गर्नुपर्ने बाध्यता हट्यो, शारदाका ७२०० घरधुरीलाई राहत",
-      "url": "https://www.onlinekhabar.com/2026/12/2081263/the-obligation-to-spend-rs-700-to-pay-rs-30-electricity-bill-has-been-removed-providing-relief-to-7200-households-in-sharda",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-21T03:16:20.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Sharada-nagarpalika-1024x576.jpg"
-    },
-    {
-      "title": "Wildlife attacks plague farmers in Mustang, over Rs 3 million in relief distributed",
-      "url": "https://english.nepalnews.com/s/business/wildlife-attacks-plague-farmers-in-mustang-over-rs-3-million-in-relief-distributed/",
-      "source": "Nepalnews",
-      "time": "2026-12-21T03:14:20.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/chauri.jpg"
-    },
-    {
-      "title": "आज चार वटा संसदीय समितिको बैठक बस्दै",
-      "url": "https://www.onlinekhabar.com/2026/12/2081182/four-parliamentary-committees-are-meeting-today-5",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-21T00:41:19.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2025/09/sanghiya-samsad-sachibalaya-1024x512.jpg"
-    },
-    {
-      "title": "भोटेकोशी बाढी : चितवनमा रहेका शवमध्ये २४ जनाको पहिचान खुल्यो, को–को हुन् ?",
-      "url": "https://www.onlinekhabar.com/2026/12/2081155/bhotekoshi-flood-24-bodies-found-in-chitwan-identified-who-are-they",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-20T15:36:39.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/08/Bepatta-aafanta-ko-khoji-5-1024x771.jpg"
-    },
-    {
-      "title": "३ अर्ब सहायताका लागि नेपालले हानी नोक्सानी कोषमा पठायो प्रस्ताव",
-      "url": "https://www.onlinekhabar.com/2026/12/2081149/nepal-sends-proposal-to-damage-relief-fund-for-rs-3-billion-aid",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-20T15:23:37.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/09/Trishuli-betrawati-devighat-8-1024x683.jpg"
-    },
-    {
-      "title": "Opposition parties meet to set agenda for Parliament session",
-      "url": "https://kathmandupost.com/profiles/2026/12/20/opposition-parties-meet-to-set-agenda-for-parliament-session",
+      "title": "Opposition parties agree to bring three motions in Parliament’s special session",
+      "url": "https://kathmandupost.com/politics/2026/12/21/opposition-parties-agree-to-bring-three-motions-in-parliament-s-special-session",
       "source": "Kathmandu Post",
-      "time": "2026-12-20T06:15:00.000Z",
+      "time": "2026-12-21T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/oppositionledermeeting021120260902311000x0-1797754046.png"
+      "image": null
     },
     {
-      "title": "Frequent power cuts hit Kathmandu amid grid upgrades",
-      "url": "https://kathmandupost.com/money/2026/12/20/frequent-power-cuts-hit-kathmandu-amid-grid-upgrades",
-      "source": "Kathmandu Post",
-      "time": "2026-12-20T06:15:00.000Z",
-      "kind": "press",
+      "title": "लैङ्गिक हिंसा सम्बन्धी केन्द्रीय अनुसन्धान कार्यदल गठन",
+      "url": "https://nepalpolice.gov.np/ne/news/11093/",
+      "source": "Nepal Police",
+      "time": "2026-12-21T12:00:00+05:45",
+      "kind": "official",
       "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/thumb3-1797749380.jpg"
-    },
-    {
-      "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
-      "url": "https://kathmandupost.com/world/2026/12/20/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast",
-      "source": "Kathmandu Post",
-      "time": "2026-12-20T06:15:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/world/AH4K5QV2IVMANKQLUVVMSEZU4M-1797737734.jpg"
+      "image": null
     },
     {
       "title": "TheSquare wins Crity Award for Himalayan Bank campaign",
