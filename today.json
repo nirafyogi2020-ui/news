@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-23T04:26:01.000Z",
+  "updated": "2026-12-23T05:07:31.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-23-nuwakot-cdo-says-permanent-resettlement-of-flood-victims-cou",
+      "title": "Nuwakot CDO says permanent resettlement of flood victims could take up to 18 months",
+      "time": "2026-12-23T05:07:31.000Z",
+      "image": "",
+      "body": [
+        "Nuwakot, December 23 The government on Tuesday decided to arrange land for the permanent resettlement of people affected by the Bhotekoshi floods in Rasuwa and Nuwakot."
+      ],
+      "sources": [
+        {
+          "name": "Onlinekhabar",
+          "url": "https://english.onlinekhabar.com/nuwakot-cdo-says-permanent-resettlement-of-flood-victims-could-take-up-to-18-months.html"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-23-8adbc599",
       "title": "नुवाकोटका सीडीओ भन्छन्– ‘बाढीपीडितको स्थायी पुन:स्थापनामा डेढ वर्ष लाग्न सक्छ’",
@@ -13,22 +29,6 @@
         {
           "name": "Onlinekhabar (Nepali)",
           "url": "https://www.onlinekhabar.com/2026/12/2082695/nuwakot-cdo-says-permanent-rehabilitation-of-flood-victims-may-take-one-and-a-half-years"
-        }
-      ],
-      "auto": true
-    },
-    {
-      "id": "auto-2026-12-23-ce26544f",
-      "title": "आजदेखि संसद्को विशेष अधिवेशन, सत्ता पक्ष र विपक्षीको आ-आफ्नै तयारी",
-      "time": "2026-12-23T01:26:06.000Z",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/06/New-Parliament-Meeting-Hall-Samsad-1-1024x683.jpg",
-      "body": [
-        "संसद् बैठकमा विपक्षी दलहरूले विभिन्न सार्वजनिक सरोकारका विषय उठाउने तयारी गरेका छन् ।"
-      ],
-      "sources": [
-        {
-          "name": "Onlinekhabar (Nepali)",
-          "url": "https://www.onlinekhabar.com/2026/12/2082621/special-session-of-parliament-from-today-ruling-party-and-opposition-make-their-own-preparations"
         }
       ],
       "auto": true
