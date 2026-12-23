@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T06:50:42.000Z",
+  "updated": "2026-12-23T00:45:04.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-23-auto-2026-12-23-8d655e08/",
+      "title": "तीन महिनादेखि बेनी–दरवाङ सडक ठप्प, यात्रुलाई सास्ती",
+      "time": "2026-12-23T00:45:04.000Z",
+      "summary": "म्याग्दी– नदीको बाढीले कटान गरेर मालिका गाउँपालिका–६ बालौटेमा भत्काएको बेनी–दरवाङ सडक तीन महिनासम्म पनि मर्मत हुन सकेको छैन । सडक अवरुद्ध भएपछि पश्चिम म्याग्दीका सर्वसाधारणले सास्ती भोग्नुपरेको छ ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
     {
       "url": "/updates/2026-12-22-auto-2026-12-22-78-flood-affected-families-to-receive-housing-and-live/",
       "title": "78 flood-affected families to receive housing and livelihood grants in Gorkha",
