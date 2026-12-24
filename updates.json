@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T05:07:31.000Z",
+  "updated": "2026-12-24T01:49:00.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,24 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-24-auto-2026-12-24-8934a06f/",
+      "title": "मध्यकालीगण्डकी जलविद्युत् आयोजना तीन महिनापछि सञ्चालन",
+      "time": "2026-12-24T01:49:00.000Z",
+      "summary": "म्याग्दी- गत असोज दोस्रो हप्ताको विपद्का कारण अवरुद्ध म्याग्दीमा निर्माणाधीन ६६ दशमलव तीन मेगावाट क्षमताको मध्यकालीगण्डकी जलविद्युत् आयोजना तीन महिनापछि सञ्चालनमा आएको छ ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-24-auto-2026-12-24-light-rainfall-snowfall-likely-in-himalayan-region/",
+      "title": "Light rainfall, snowfall likely in Himalayan region",
+      "time": "2026-12-24T01:48:59.000Z",
+      "summary": "KATHMANDU: Cloudy conditions are likely in the Himalayan and hilly regions of the country today with chances of light rainfall and snowfall in a few places, according to the Meteorological Forecasting Division of the Nepal Meteorological…",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-23-auto-2026-12-23-nuwakot-cdo-says-permanent-resettlement-of-flood-victi/",
       "title": "Nuwakot CDO says permanent resettlement of flood victims could take up to 18 months",
