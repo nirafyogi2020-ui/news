@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:21:07.000Z",
+  "updated": "2026-12-25T02:03:04.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-25-auto-2026-12-25-snowfall-in-himalayan-region-likely/",
+      "title": "Snowfall in Himalayan region likely",
+      "time": "2026-12-25T02:03:04.000Z",
+      "summary": "KATHMANDU: The Himalayan and hilly regions of the country are likely to remain cloudy and some parts will receive light rain and snowfall, the Meteorological Forecasting Division of the Nepal Meteorological Department stated.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-24-auto-2026-12-24-1723023a/",
       "title": "बाढी प्रभावित बालबालिकालाई १८ वर्षसम्म मासिक ६ हजार ५ सयदेखि साढे १७ हजारसम्म सहयोग",
