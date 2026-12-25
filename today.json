@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-25T02:03:04.000Z",
+  "updated": "2026-12-25T02:47:04.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-25-911d9a9d",
+      "title": "त्रिशूली किनारमा खस्यो युरिया मल बोकेको ट्रक",
+      "time": "2026-12-25T02:47:04.000Z",
+      "image": "",
+      "body": [
+        "१० पुस, चितवन । मुग्लिन–नारायणगढ सडकखण्ड अन्तर्गत चितवनको इच्छाकामना गाउँपालिका–६ पाँचकिलो भन्ने स्थानमा युरिया मल बोकेको ट्रक दुर्घटना भएको छ ।"
+      ],
+      "sources": [
+        {
+          "name": "Onlinekhabar (Nepali)",
+          "url": "https://www.onlinekhabar.com/2026/12/2084208/truck-carrying-urea-fertilizer-falls-on-trishuli-riverbank"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-25-snowfall-in-himalayan-region-likely",
       "title": "Snowfall in Himalayan region likely",

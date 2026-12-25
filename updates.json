@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T02:03:04.000Z",
+  "updated": "2026-12-25T02:47:04.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-25-auto-2026-12-25-911d9a9d/",
+      "title": "त्रिशूली किनारमा खस्यो युरिया मल बोकेको ट्रक",
+      "time": "2026-12-25T02:47:04.000Z",
+      "summary": "१० पुस, चितवन । मुग्लिन–नारायणगढ सडकखण्ड अन्तर्गत चितवनको इच्छाकामना गाउँपालिका–६ पाँचकिलो भन्ने स्थानमा युरिया मल बोकेको ट्रक दुर्घटना भएको छ ।",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2026-12-25-auto-2026-12-25-snowfall-in-himalayan-region-likely/",
       "title": "Snowfall in Himalayan region likely",
