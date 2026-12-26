@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T02:45:49.000Z",
+  "updated": "2026-12-26T07:17:26.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-26-auto-2026-12-26-7143d284/",
+      "title": "हिमपहिरोमा परी कश्मीरमा सात जनाको मृत्यु",
+      "time": "2026-12-26T07:17:26.000Z",
+      "summary": "एजेन्सी– भारत प्रशासित कश्मीरमा भारी हिमपातका कारण भएका दुई छुट्टाछुट्टै घटनामा परी कम्तीमा सात जनाको मृत्यु भएको छ भने एक जना बेपत्ता भएका छन्।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
     {
       "url": "/updates/2026-12-26-auto-2026-12-26-minister-dr-timilsina-directs-authorities-to-ensure-ef/",
       "title": "Minister Dr Timilsina directs authorities to ensure effective public service",
