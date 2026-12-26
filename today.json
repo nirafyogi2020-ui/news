@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-26T07:17:26.000Z",
+  "updated": "2026-12-26T09:24:50.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-26-woman-s-body-recovered-in-trishuli-four-months-after-floods",
+      "title": "Woman’s body recovered in Trishuli four months after floods",
+      "time": "2026-12-26T09:24:50.000Z",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/08/Betrawati.png",
+      "body": [
+        "NUWAKOT: The body of a woman, who went missing following the Bhote Koshi River floods in Trishuli Bazaar on August 26, was recovered today, nearly four months after the disaster."
+      ],
+      "sources": [
+        {
+          "name": "Nepalnews",
+          "url": "https://english.nepalnews.com/s/nation/womans-body-recovered-in-trishuli-four-months-after-floods/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-26-7143d284",
       "title": "हिमपहिरोमा परी कश्मीरमा सात जनाको मृत्यु",
@@ -13,22 +29,6 @@
         {
           "name": "Khabarhub",
           "url": "https://khabarhub.com/2026/26/1062018/"
-        }
-      ],
-      "auto": true
-    },
-    {
-      "id": "auto-2026-12-26-minister-dr-timilsina-directs-authorities-to-ensure-effectiv",
-      "title": "Minister Dr Timilsina directs authorities to ensure effective public service",
-      "time": "2026-12-26T02:45:49.000Z",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/COMMUNICATION_OFFICER_1I0A13492-scaled.jpg",
-      "body": [
-        "JUMLA: Minister for Information and Communications, Dr Bikram Timilsina, has directed the chiefs of government offices here to ensure effective public service delivery."
-      ],
-      "sources": [
-        {
-          "name": "Nepalnews",
-          "url": "https://english.nepalnews.com/s/nation/minister-dr-timilsina-directs-authorities-to-ensure-effective-public-service/"
         }
       ],
       "auto": true
