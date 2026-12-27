@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:24:50.000Z",
+  "updated": "2026-12-27T05:29:25.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-27-auto-2026-12-27-9e99eebb/",
+      "title": "दोलखाको बिगुमा हेलिकप्टर दुर्घटना",
+      "time": "2026-12-27T05:29:25.000Z",
+      "summary": "काठमाडौँ– दोलखामा हेलिकप्टर दुर्घटना भएको छ । दोलखाको बिगु गाउँपालिका र गौरीशंकर गाउँपालिकाको सिमानामा सिम्रिक एयरको हेलिकप्टर दुर्घटना भएको हो । जलविद्युत् आयोजनाको सामान ढुवानीमा प्रयोग भएको हेलिकोप्टर दुर्घटना भएको प्रहरीले जनाएको छ ।",
+      "sources": [
+        "Khabarhub"
+      ]
+    },
     {
       "url": "/updates/2026-12-26-auto-2026-12-26-woman-s-body-recovered-in-trishuli-four-months-after-f/",
       "title": "Woman’s body recovered in Trishuli four months after floods",
