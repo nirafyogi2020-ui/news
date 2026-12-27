@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T06:51:41.000Z",
+  "updated": "2026-12-27T07:30:40.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-27-auto-2026-12-27-western-disturbance-brings-cloudy-skies-rain-unlikely-/",
+      "title": "Western disturbance brings cloudy skies, rain unlikely in Kathmandu",
+      "time": "2026-12-27T07:30:40.000Z",
+      "summary": "Kathmandu, December 27 A western disturbance has brought cloudy weather across the country, with reduced sunshine expected for the next four to five days.",
+      "sources": [
+        "Onlinekhabar"
+      ]
+    },
     {
       "url": "/updates/2026-12-27-auto-2026-12-27-0d1ea52c/",
       "title": "बाढीपीडित बस्तीमा पानी : अस्थायी राहत, दिगो समाधानको प्रतीक्षा",
