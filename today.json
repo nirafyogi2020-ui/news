@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T06:45:04.000Z",
+  "updated": "2026-12-27T06:51:41.000Z",
   "posts": [
+    {
+      "id": "auto-2026-12-27-0d1ea52c",
+      "title": "बाढीपीडित बस्तीमा पानी : अस्थायी राहत, दिगो समाधानको प्रतीक्षा",
+      "time": "2026-12-27T06:51:41.000Z",
+      "image": "",
+      "body": [
+        "बाढीले खानेपानीको पुरानो स्रोत र वितरण प्रणाली बगाएपछि नुवाकोटको सिमचौरका बासिन्दाले पानीकै लागि घण्टौँ लाइनमा बस्नुपर्‍यो ।"
+      ],
+      "sources": [
+        {
+          "name": "Onlinekhabar (Nepali)",
+          "url": "https://www.onlinekhabar.com/2026/12/2085303/water-in-flood-affected-settlements-temporary-relief-waiting-for-a-lasting-solution"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-27-four-die-in-dolakha-helicopter-crash",
       "title": "Four die in Dolakha helicopter crash",
