@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:06:35.740Z",
+  "updated": "2026-12-29T03:44:54.041Z",
   "items": [
     {
       "title": "Western Low-Pressure System to bring rain, snowfall and thunderstorms across nation",
@@ -8,7 +8,7 @@
       "time": "2026-12-29T01:29:13.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/09/rain-1-scaled.jpg"
     },
     {
       "title": "प्रतिनिधिसभाको बैठक बस्दै, विभिन्न जरुरी सार्वजनिक महत्वका प्रस्ताव प्रस्तुत गरिने",
@@ -26,7 +26,7 @@
       "time": "2026-12-28T17:26:11.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/09/Cholendra-Shumsher1.jpg"
     },
     {
       "title": "NCC shaping citizens committed to nationalism: CoAS Sigdel",
@@ -35,7 +35,7 @@
       "time": "2026-12-28T16:15:07.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/12/Nepal-Army.jpg"
     },
     {
       "title": "सरकारलाई नम्बर नै दिने भए यसरी दिउँ",
@@ -44,7 +44,7 @@
       "time": "2026-12-28T16:03:07.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/Espresso-1024x576.jpg"
     },
     {
       "title": "रसुवा बाढी प्रभावित लघुवित्तका ऋणीले थप ५० प्रतिशतसम्म कर्जा पाउने",
@@ -53,7 +53,7 @@
       "time": "2026-12-28T14:46:03.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/09/Rasuwa-fadke-9-1024x681.jpg"
     },
     {
       "title": "रसुवा-भोटेकोशी बाढी प्रभावित ऋणीको कर्जा २०८५ असारसम्म खराब वर्गमा नपर्ने",
@@ -62,7 +62,7 @@
       "time": "2026-12-28T14:07:57.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/09/Bank-.jpg"
     },
     {
       "title": "रसुवा-भोटेकोशी बाढी प्रभावित ऋणीलाई किस्ता भुक्तानीमा ६ महिना थप",
@@ -71,7 +71,7 @@
       "time": "2026-12-28T13:31:44.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/08/Trishuli-badhi5-1024x632.jpg"
     },
     {
       "title": "रसुवा बाढीबाट प्रभावित ऋणीको वर्गीकरण, थप कर्जामा ०.५ प्रतिशत प्रिमियम",
@@ -80,16 +80,7 @@
       "time": "2026-12-28T12:58:45.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
-    },
-    {
-      "title": "इक्वेडरको तटीय क्षेत्रमा डुङ्गा पल्टिँदा छ जनाको मृत्यु, तीन बेपत्ता",
-      "url": "https://www.onlinekhabar.com/2026/12/2086344/six-dead-three-missing-after-boat-capsizes-off-ecuador-coast",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-28T12:56:10.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": null
+      "image": "https://www.onlinekhabar.com/wp-content/uploads/2021/10/NRB-1024x697.jpg"
     },
     {
       "title": "Security personnel begin CSSR training to boost disaster response",
@@ -98,7 +89,7 @@
       "time": "2026-12-28T10:50:04.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-4.28.23-PM.jpeg"
     },
     {
       "title": "The top 26 Kathmandu Post stories of 2026",
@@ -107,7 +98,7 @@
       "time": "2026-12-28T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/year%20ender%20collage.jpg"
     },
     {
       "title": "Opposition accuses government of undermining Parliament and concentrating power",
@@ -116,7 +107,7 @@
       "time": "2026-12-28T06:15:00.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": null
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/third-party/20830913ParliamentNPL101-1798451005.jpg"
     },
     {
       "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
