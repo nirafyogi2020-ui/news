@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:02:24.000Z",
+  "updated": "2026-12-30T03:41:06.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -113,10 +113,19 @@
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
     {
-      "url": "/updates/2026-12-30-auto-2026-12-30-8e2c2913/",
-      "title": "म्याग्दीमा धानको उत्पादन बढ्यो",
-      "time": "2026-12-30T00:02:24.000Z",
-      "summary": "म्याग्दी – म्याग्दीमा यस वर्ष धानको उत्पादन बढेको र कोदोको यथावत् रहेको छ । धान र कोदो म्याग्दीका प्रमुख खाद्यबाली हुन् ।",
+      "url": "/updates/2026-12-30-auto-2026-12-30-westerly-winds-to-bring-cloudy-skies-chances-of-snowfa/",
+      "title": "Westerly winds to bring cloudy skies, chances of snowfall",
+      "time": "2026-12-30T03:41:06.000Z",
+      "summary": "KATHMANDU: Several parts of the country are likely to witness cloudy weather tonight, with chances of light rain and snowfall in some Himalayan areas, according to the Meteorological Forecasting Division.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
+    {
+      "url": "/updates/2026-12-30-auto-2026-12-30-4f01739e/",
+      "title": "जुम्लामा हिमपातले किसानलाई राहत",
+      "time": "2026-12-30T03:40:00.000Z",
+      "summary": "जुम्ला– हिमाली जिल्ला जुम्लामा यो वर्ष पहिलो हिमपात भएको छ । मङ्गलबार परेको हिमपात र वर्षाले जिल्लाका किसानलाई राहत पुगेको छ । ढिलोगरी वर्षासँगै भएको हिमपातपछि आकासे पानीको पर्खाइमा रहेका किसान भने खुसी भएका छन् ।",
       "sources": [
         "Khabarhub"
       ]
