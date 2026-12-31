@@ -1,104 +1,77 @@
 {
-  "updated": "2026-12-30T04:30:35.949Z",
+  "updated": "2026-12-31T04:57:48.976Z",
   "items": [
     {
-      "title": "In Syafrubesi, home is no longer what it used to be",
-      "url": "https://english.onlinekhabar.com/syafrubesi-no-longer-what-it-was.html",
-      "source": "Onlinekhabar",
-      "time": "2026-12-30T04:22:21.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Rasuwa-flood-syaphru-9.jpg"
-    },
-    {
-      "title": "निर्माणाधीन सुपर त्रिशूली जलविद्युत् आयोजना (तस्बिर)",
-      "url": "https://khabarhub.com/2026/30/1063223/",
+      "title": "प्रधानमन्त्री बालेनले बोलाए विपद् राष्ट्रिय परिषद्को बैठक",
+      "url": "https://khabarhub.com/2026/31/1063593/",
       "source": "Khabarhub",
-      "time": "2026-12-30T04:16:59.000Z",
+      "time": "2026-12-31T04:48:59.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://www.khabarhub.com/wp-content/uploads/2026/12/super-trisuli-hydro-7-400x220.jpg"
+      "image": "https://www.khabarhub.com/wp-content/uploads/2026/03/balendra-shah-pm-400x220.jpg"
     },
     {
-      "title": "Westerly winds to bring cloudy skies, chances of snowfall",
-      "url": "https://english.nepalnews.com/s/weather/westerly-winds-to-bring-cloudy-skies-chances-of-snowfall/",
-      "source": "Nepalnews",
-      "time": "2026-12-30T03:41:06.000Z",
+      "title": "Massive storm inundates California",
+      "url": "https://risingnepaldaily.com/news/90456",
+      "source": "The Rising Nepal",
+      "time": "2026-12-31T02:33:51.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/01/Himpat0-1.jpg"
+      "image": "https://risingnepaldaily.com/storage/media/114364/Untitled-1.jpg"
     },
     {
-      "title": "जुम्लामा हिमपातले किसानलाई राहत",
-      "url": "https://khabarhub.com/2026/30/1063217/",
-      "source": "Khabarhub",
-      "time": "2026-12-30T03:40:00.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.khabarhub.com/wp-content/uploads/2019/12/Himpat_jumla-400x220.jpg"
-    },
-    {
-      "title": "स्याफ्रुमा मान्छे फर्के, खुसी फर्केन",
-      "url": "https://www.onlinekhabar.com/2026/12/2087040/people-returned-to-syafru-but-happiness-did-not-return",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-29T16:14:19.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/syafrubesi_samjhana_frame_1248x832-1024x683.png"
-    },
-    {
-      "title": "NRB eases access to new loans and repayment for Rasuwa-Bhotekoshi flood survivors",
-      "url": "https://english.nepalnews.com/s/business/nrb-eases-access-to-new-loans-and-repayment-for-rasuwa-bhotekoshi-flood-survivors/",
-      "source": "Nepalnews",
-      "time": "2026-12-29T16:12:20.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://english.nepalnews.com/wp-content/uploads/2026/07/RASTRA-BANK.jpeg"
-    },
-    {
-      "title": "Contractor seeks two-year extension to complete Gautam Buddha International Cricket Stadium",
-      "url": "https://english.onlinekhabar.com/extension-complete-gautam-buddha-international-cricket-stadium.html",
+      "title": "Work on floodlights at Gautam Buddha Cricket Stadium to begin this fiscal year",
+      "url": "https://english.onlinekhabar.com/floodlights-gautam-buddha-cricket-stadium.html",
       "source": "Onlinekhabar",
-      "time": "2026-12-29T14:07:32.000Z",
+      "time": "2026-12-30T11:34:06.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Gautam-Buddha-International-Cricket-Stadium.jpg"
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/gautambudda.jpg"
     },
     {
-      "title": "सुत्केरी र नवजात शिशुको हवाई उद्धार",
-      "url": "https://www.onlinekhabar.com/2026/12/2087077/air-rescue-of-pregnant-women-and-newborns",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-29T13:32:05.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/heli-1024x500.jpg"
-    },
-    {
-      "title": "काश्मिरमा हिमपहिरोमा परी चार सैनिकको मृत्यु",
-      "url": "https://www.onlinekhabar.com/2026/12/2087039/four-soldiers-killed-in-avalanche-in-kashmir",
-      "source": "Onlinekhabar (Nepali)",
-      "time": "2026-12-29T13:02:04.000Z",
-      "kind": "press",
-      "region": "nepal",
-      "image": "https://www.onlinekhabar.com/wp-content/uploads/2026/12/india-1024x500.jpg"
-    },
-    {
-      "title": "4 Indian soldiers killed in avalanche in Jammu and Kashmir",
-      "url": "https://english.onlinekhabar.com/4-indian-soldiers-killed-in-avalanche-in-jammu-and-kashmir.html",
+      "title": "Finance Minister warns of strict tax enforcement from January 15",
+      "url": "https://english.onlinekhabar.com/finance-minister-strict-tax-enforcement.html",
       "source": "Onlinekhabar",
-      "time": "2026-12-29T09:51:55.000Z",
+      "time": "2026-12-30T10:02:33.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Jammu-kasmir_indian-army-1024x599-1.jpg"
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/10/swarnim-wagle-8.jpg"
     },
     {
-      "title": "Lower Seti Hydropower Project to resume exploratory tunnel construction",
-      "url": "https://english.onlinekhabar.com/lower-seti-hydropower-project-to-resume-exploratory-tunnel-construction.html",
+      "title": "Gandaki Speaker urges equal priority for reconstruction in Trishuli and Budhi Gandaki areas",
+      "url": "https://english.onlinekhabar.com/gandaki-speaker-urges-equal-priority-for-reconstruction-in-trishuli-and-budhi-gandaki-areas.html",
       "source": "Onlinekhabar",
-      "time": "2026-12-29T09:48:53.000Z",
+      "time": "2026-12-30T09:55:32.000Z",
       "kind": "press",
       "region": "nepal",
-      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/tallo-seti-ayojana-1024x599-1.jpg"
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/krishna-dhital-1024x500-1.jpg"
+    },
+    {
+      "title": "Techspire College opens applications for social hackathon on disaster communication",
+      "url": "https://english.onlinekhabar.com/techspire-college-hackathon.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-30T09:26:43.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-30-at-2.17.43-PM.jpeg"
+    },
+    {
+      "title": "Bagmati Chief Minister blames Federal Government for delays in disaster reconstruction",
+      "url": "https://english.onlinekhabar.com/bagmati-chief-minister-blames-federal-government-for-delays-in-disaster-reconstruction.html",
+      "source": "Onlinekhabar",
+      "time": "2026-12-30T09:25:15.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://english.onlinekhabar.com/wp-content/uploads/2026/12/Kiran-thapamagar-.jpg"
+    },
+    {
+      "title": "Four months on, experts still divided over name and cause of Bhotekoshi disaster",
+      "url": "https://kathmandupost.com/national/2026/12/30/four-months-on-experts-still-divided-over-name-and-cause-of-bhotekoshi-disaster",
+      "source": "Kathmandu Post",
+      "time": "2026-12-30T06:15:00.000Z",
+      "kind": "press",
+      "region": "nepal",
+      "image": "https://assets-cdn.kathmandupost.com/uploads/source/news/2026/news/flood15920260632301000x0-1798644010.jpg"
     },
     {
       "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
