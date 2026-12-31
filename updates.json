@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:05:07.000Z",
+  "updated": "2026-12-31T05:49:59.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2026-12-31-auto-2026-12-31-national-council-for-disaster-risk-reduction-to-hold-2/",
+      "title": "National Council for Disaster Risk Reduction to Hold 22nd Meeting",
+      "time": "2026-12-31T05:49:59.000Z",
+      "summary": "KATHMANDU: The 22nd meeting of the National Council for Disaster Risk Reduction and Management is scheduled to take place today, Thursday, under the chairmanship of the Prime Minister.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2026-12-31-auto-2026-12-31-9eed4748/",
       "title": "विपद् जोखिम न्यूनीकरण तथा व्यवस्थापन राष्ट्रिय परिषद्को बैठक बस्दै",
