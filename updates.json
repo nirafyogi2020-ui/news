@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:54:47.000Z",
+  "updated": "2027-01-01T03:28:49.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2027-01-01-auto-2027-01-01-55c5a8ed/",
+      "title": "पर्वतको जलजलाका चार बस्ती स्थानान्तरण गर्न सुझाव",
+      "time": "2027-01-01T03:28:49.000Z",
+      "summary": "१७ पुस, म्याग्दी । यस वर्षको मनसुनजन्य विपद्बाट प्रभावित म्याग्दीको सदरमुकाम बेनी बजारसँगै जोडिएको पर्वतको जलजला गाउँपालिकाका पहिरोको उच्च जोखिममा रहेका चारवटा बस्ती स्थानान्तरण गर्न विज्ञ टोलीले सुझाव दिएको छ ।",
+      "sources": [
+        "Onlinekhabar (Nepali)"
+      ]
+    },
     {
       "url": "/updates/2027-01-01-auto-2027-01-01-experts-suggest-to-relocate-four-settlements-of-jaljal/",
       "title": "Experts suggest to relocate four settlements of Jaljala rural municipality",
