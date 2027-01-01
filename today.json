@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-31T05:49:59.000Z",
+  "updated": "2027-01-01T01:20:09.000Z",
   "posts": [
+    {
+      "id": "auto-2027-01-01-weather-update-partly-cloudy-weather-likely-in-himalayan-hil",
+      "title": "Weather update: partly cloudy weather likely in Himalayan, hilly regions",
+      "time": "2027-01-01T01:20:09.000Z",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2026/09/rain-1-scaled.jpg",
+      "body": [
+        "KATHMANDU: Currently, the country is under the influence of westerly winds."
+      ],
+      "sources": [
+        {
+          "name": "Nepalnews",
+          "url": "https://english.nepalnews.com/s/weather/weather-update-partly-cloudy-weather-likely-in-himalayan-hilly-regions/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2026-12-31-national-council-for-disaster-risk-reduction-to-hold-22nd-me",
       "title": "National Council for Disaster Risk Reduction to Hold 22nd Meeting",
