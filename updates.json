@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:20:09.000Z",
+  "updated": "2027-01-01T02:54:47.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2027-01-01-auto-2027-01-01-experts-suggest-to-relocate-four-settlements-of-jaljal/",
+      "title": "Experts suggest to relocate four settlements of Jaljala rural municipality",
+      "time": "2027-01-01T02:54:47.000Z",
+      "summary": "MYAGDI: A team of experts has suggested to relocate four settlements of Jaljala rural municipality of Parbat that are at the risk of landslide.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2027-01-01-auto-2027-01-01-weather-update-partly-cloudy-weather-likely-in-himalay/",
       "title": "Weather update: partly cloudy weather likely in Himalayan, hilly regions",

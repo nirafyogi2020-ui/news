@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T01:20:09.000Z",
+  "updated": "2027-01-01T02:54:47.000Z",
   "posts": [
+    {
+      "id": "auto-2027-01-01-experts-suggest-to-relocate-four-settlements-of-jaljala-rura",
+      "title": "Experts suggest to relocate four settlements of Jaljala rural municipality",
+      "time": "2027-01-01T02:54:47.000Z",
+      "image": "https://english.nepalnews.com/wp-content/uploads/2027/01/Jaljala-ko-4-Basti-Sarna-Feedback.jpg",
+      "body": [
+        "MYAGDI: A team of experts has suggested to relocate four settlements of Jaljala rural municipality of Parbat that are at the risk of landslide."
+      ],
+      "sources": [
+        {
+          "name": "Nepalnews",
+          "url": "https://english.nepalnews.com/s/nation/experts-suggest-to-relocate-four-settlements-of-jaljala-rural-municipality/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2027-01-01-weather-update-partly-cloudy-weather-likely-in-himalayan-hil",
       "title": "Weather update: partly cloudy weather likely in Himalayan, hilly regions",
