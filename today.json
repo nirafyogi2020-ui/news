@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-02T01:25:08.000Z",
+  "updated": "2027-01-02T03:35:00.000Z",
   "posts": [
+    {
+      "id": "auto-2027-01-02-d94eed25",
+      "title": "त्रियुगा नगरपालिकाबाट १७ जना सडक मानवको उद्दार",
+      "time": "2027-01-02T03:35:00.000Z",
+      "image": "https://www.khabarhub.com/wp-content/uploads/2022/06/triyug-400x220.jpeg",
+      "body": [
+        "उदयपुर– उदयपुरको त्रियुगा नगरपालिकाले सडक आश्रित भई जीवनयापन गर्दै आएका सडक मानवको उद्दार गरेको छ । नगरपालिकाले नगरक्षेत्रबाट १७ जनाको उद्दार गरी आवश्यक उपचार, संरक्षण तथा पुनःस्थापनाका लागि विराटनगरस्थित मानव सेवा आश्रम पठाएको हो ।"
+      ],
+      "sources": [
+        {
+          "name": "Khabarhub",
+          "url": "https://khabarhub.com/2027/02/1064164/"
+        }
+      ],
+      "auto": true
+    },
     {
       "id": "auto-2027-01-02-triyuga-municipality-rescues-17-street-people",
       "title": "Triyuga Municipality rescues 17 street people",
