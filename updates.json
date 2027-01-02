@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:28:49.000Z",
+  "updated": "2027-01-02T01:25:08.000Z",
   "figures": {
     "dead": {
       "metric": "dead",
@@ -112,6 +112,15 @@
   },
   "site": "https://nepaldisasterupdatelive.nxtimaginelabs.com",
   "updates": [
+    {
+      "url": "/updates/2027-01-02-auto-2027-01-02-triyuga-municipality-rescues-17-street-people/",
+      "title": "Triyuga Municipality rescues 17 street people",
+      "time": "2027-01-02T01:25:08.000Z",
+      "summary": "UDAYAPUR: Triyuga Municipality in the district has recently rescued 17 homeless persons who were staying in street. The local government rescued them for their rehabilitation and treatment.",
+      "sources": [
+        "Nepalnews"
+      ]
+    },
     {
       "url": "/updates/2027-01-01-auto-2027-01-01-55c5a8ed/",
       "title": "पर्वतको जलजलाका चार बस्ती स्थानान्तरण गर्न सुझाव",
